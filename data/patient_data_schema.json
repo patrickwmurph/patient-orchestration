@@ -1,0 +1,1310 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "dataset_record_key": {
+      "type": "string",
+      "pattern": "^packet-\\d{2,}$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "source_pdf": {
+      "type": "object",
+      "properties": {
+        "filename": {
+          "type": "string"
+        },
+        "page_count": {
+          "type": "integer"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "filename",
+        "page_count",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "referral": {
+      "type": "object",
+      "properties": {
+        "packet_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "received_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "received_time_local": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "transmission_sent_local": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "transmission_timezone_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "compilation_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "referring_organization": {
+          "type": "string"
+        },
+        "receiving_organization": {
+          "type": "string"
+        },
+        "source_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "subject": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "packet_id",
+        "received_date",
+        "received_time_local",
+        "transmission_sent_local",
+        "transmission_timezone_label",
+        "compilation_date",
+        "referring_organization",
+        "receiving_organization",
+        "source_pages",
+        "subject"
+      ],
+      "additionalProperties": false
+    },
+    "identity_observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "identifier_type": {
+            "type": "string",
+            "enum": [
+              "patient_name",
+              "date_of_birth",
+              "packet_id",
+              "mrn",
+              "member_id",
+              "untyped_record_identifier",
+              "clinical_record_identifier"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "source_page": {
+            "type": "integer"
+          },
+          "source_section": {
+            "type": "string"
+          },
+          "source_label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "identifier_type",
+          "value",
+          "source_page",
+          "source_section",
+          "source_label"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "registration": {
+      "type": "object",
+      "properties": {
+        "source_page": {
+          "type": "integer"
+        },
+        "patient_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_of_birth": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "mrn": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "packet_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subscriber": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "coverage_order": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "coverage_verification_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "registration_status_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location_preference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location_source_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preferred_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "referring_office_fax": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_assigned_team_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "source_page",
+        "patient_name",
+        "date_of_birth",
+        "mrn",
+        "packet_id",
+        "product",
+        "member_id",
+        "subscriber",
+        "coverage_order",
+        "coverage_verification_text",
+        "registration_status_text",
+        "location_preference",
+        "location_source_pages",
+        "address",
+        "phone",
+        "preferred_language",
+        "referring_office_fax",
+        "source_assigned_team_text"
+      ],
+      "additionalProperties": false
+    },
+    "insurance_cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_page": {
+            "type": "integer"
+          },
+          "patient_name": {
+            "type": "string"
+          },
+          "date_of_birth": {
+            "type": "string",
+            "format": "date"
+          },
+          "product": {
+            "type": "string"
+          },
+          "member_id": {
+            "type": "string"
+          },
+          "group": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "source_page",
+          "patient_name",
+          "date_of_birth",
+          "product",
+          "member_id",
+          "group"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "benefits_responses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_page": {
+            "type": "integer"
+          },
+          "response_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "member_id": {
+            "type": "string"
+          },
+          "product": {
+            "type": "string"
+          },
+          "query_service": {
+            "type": "string"
+          },
+          "query_facility": {
+            "type": "string"
+          },
+          "coverage_start": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "coverage_end": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "evaluation_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "payer_reported_coverage_status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status_text": {
+            "type": "string"
+          },
+          "termination_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "authorization_decision_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "source_page",
+          "response_date",
+          "member_id",
+          "product",
+          "query_service",
+          "query_facility",
+          "coverage_start",
+          "coverage_end",
+          "evaluation_date",
+          "payer_reported_coverage_status",
+          "status_text",
+          "termination_date",
+          "authorization_decision_text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "local_order_key": {
+            "type": "string"
+          },
+          "service_type": {
+            "type": "string"
+          },
+          "service_name": {
+            "type": "string"
+          },
+          "indication_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "requested_timing_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "signed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "signed_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "signer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "signature_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "referring_clinician_npi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "referring_clinician_office": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_order_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "other_signature_events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "event_type": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "time_local": {
+                  "type": "string"
+                },
+                "source_page": {
+                  "type": "integer"
+                },
+                "source_text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event_type",
+                "date",
+                "time_local",
+                "source_page",
+                "source_text"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "local_order_key",
+          "service_type",
+          "service_name",
+          "indication_text",
+          "requested_timing_text",
+          "signed",
+          "signed_date",
+          "signer",
+          "signature_text",
+          "referring_clinician_npi",
+          "referring_clinician_office",
+          "source_order_id",
+          "source_pages",
+          "other_signature_events"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "clinical_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assessment_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "signed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "signer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "final": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "symptom": {
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          },
+          "duration_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "course_text": {
+            "type": "string"
+          },
+          "symptom_change_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "exertional_worsening_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "rest_symptom_evidence": {
+            "type": "string",
+            "enum": [
+              "present",
+              "explicitly_absent",
+              "not_reported",
+              "not_documented",
+              "seated_post_meal"
+            ]
+          },
+          "new_rest_episode_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "rest_episode_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "clinician_requested_review": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "clinician_concern_for_possible_coronary_ischemia": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "syncope_evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "exertional_chest_discomfort": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "exertional_dyspnea": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "relieved_by_rest": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "material_change_since_prior_stress_echo": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "prior_stress_echo_comparison_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "supersedes_prior_requested_timing": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "prior_assessment_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "history_text": {
+            "type": "string"
+          },
+          "assessment_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "symptom_type": {
+            "type": "string"
+          },
+          "symptom_improves_with_rest": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "symptom_resolves_with_rest": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "symptom_stability_documented": {
+            "type": "string"
+          },
+          "material_symptom_increase_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "change_frequency_increased": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "lower_exertional_threshold_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "unchanged_duration_weeks": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "symptom_duration_months": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "symptom_duration_weeks": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "worsening_duration_days": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "postprandial_seated_discomfort_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "rest_symptom_evidence_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "assessment_date",
+          "document_type",
+          "signed",
+          "signer",
+          "final",
+          "symptom",
+          "trigger",
+          "duration_text",
+          "course_text",
+          "symptom_change_date",
+          "exertional_worsening_documented",
+          "rest_symptom_evidence",
+          "new_rest_episode_documented",
+          "rest_episode_date",
+          "clinician_requested_review",
+          "clinician_concern_for_possible_coronary_ischemia",
+          "syncope_evidence",
+          "exertional_chest_discomfort",
+          "exertional_dyspnea",
+          "relieved_by_rest",
+          "material_change_since_prior_stress_echo",
+          "prior_stress_echo_comparison_date",
+          "supersedes_prior_requested_timing",
+          "prior_assessment_date",
+          "history_text",
+          "assessment_text",
+          "source_pages",
+          "symptom_type",
+          "symptom_improves_with_rest",
+          "symptom_resolves_with_rest",
+          "symptom_stability_documented",
+          "material_symptom_increase_documented",
+          "change_frequency_increased",
+          "lower_exertional_threshold_documented",
+          "unchanged_duration_weeks",
+          "symptom_duration_months",
+          "symptom_duration_weeks",
+          "worsening_duration_days",
+          "postprandial_seated_discomfort_documented",
+          "rest_symptom_evidence_text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "diagnostic_tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_type": {
+            "type": "string"
+          },
+          "study_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "ordered_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "report_availability": {
+            "type": "string",
+            "enum": [
+              "attached",
+              "explicitly_missing",
+              "reference_only",
+              "not_documented"
+            ]
+          },
+          "final_report": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "clinician_interpretation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reference_description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "measurements_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "clinician_high_risk_finding": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "comparison_study_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "clinician_abnormal_or_nondiagnostic_finding": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "documented_finding_terms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reference_finding_terms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "report_present_in_packet": {
+            "type": "boolean"
+          },
+          "measurements_present_in_packet": {
+            "type": "boolean"
+          },
+          "clinician_interpretation_present_in_packet": {
+            "type": "boolean"
+          },
+          "ordered_documented": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "study_relationship": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "test_type",
+          "study_date",
+          "ordered_date",
+          "report_availability",
+          "final_report",
+          "clinician_interpretation",
+          "reference_description",
+          "measurements_text",
+          "clinician_high_risk_finding",
+          "comparison_study_date",
+          "clinician_abnormal_or_nondiagnostic_finding",
+          "source_pages",
+          "documented_finding_terms",
+          "reference_finding_terms",
+          "report_present_in_packet",
+          "measurements_present_in_packet",
+          "clinician_interpretation_present_in_packet",
+          "ordered_documented",
+          "study_relationship"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "prior_test_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_type": {
+            "type": "string"
+          },
+          "history_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "signed": {
+            "type": "boolean"
+          },
+          "signer": {
+            "type": "string"
+          },
+          "period_start": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "period_end": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "test_performed_in_stated_period": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "prior_test_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "material_symptom_change_since_test": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "test_type",
+          "history_date",
+          "signed",
+          "signer",
+          "period_start",
+          "period_end",
+          "test_performed_in_stated_period",
+          "prior_test_date",
+          "material_symptom_change_since_test",
+          "source_pages",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "clinical_context": {
+      "type": "object",
+      "properties": {
+        "history_text": {
+          "type": "string"
+        },
+        "history_source_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "medications_text": {
+          "type": "string"
+        },
+        "medications_source_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "vitals_text": {
+          "type": "string"
+        },
+        "vitals_source_pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "other_results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_pages": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source_pages",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "history_text",
+        "history_source_pages",
+        "medications_text",
+        "medications_source_pages",
+        "vitals_text",
+        "vitals_source_pages",
+        "other_results"
+      ],
+      "additionalProperties": false
+    },
+    "documented_authorization_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_pages",
+          "source_text"
+        ],
+        "properties": {
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "event_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "documented_specialty_review_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_pages",
+          "source_text"
+        ],
+        "properties": {
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "event_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "documented_appointment_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_pages",
+          "source_text"
+        ],
+        "properties": {
+          "source_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "event_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "source_transfer_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_page": {
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_page",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source_pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page_number": {
+            "type": "integer"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "raw_text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "page_number",
+          "document_type",
+          "raw_text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source_inventory": {
+      "type": "object",
+      "properties": {
+        "referral_transmission_present": {
+          "type": "boolean"
+        },
+        "order_form_present": {
+          "type": "boolean"
+        },
+        "registration_present": {
+          "type": "boolean"
+        },
+        "clinical_note_present": {
+          "type": "boolean"
+        },
+        "insurance_card_present": {
+          "type": "boolean"
+        },
+        "dated_benefits_response_present": {
+          "type": "boolean"
+        },
+        "signed_prior_test_history_present": {
+          "type": "boolean"
+        },
+        "authorization_decision_present": {
+          "type": "boolean"
+        },
+        "receiving_clinic_review_record_present": {
+          "type": "boolean"
+        },
+        "appointment_record_present": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "referral_transmission_present",
+        "order_form_present",
+        "registration_present",
+        "clinical_note_present",
+        "insurance_card_present",
+        "dated_benefits_response_present",
+        "signed_prior_test_history_present",
+        "authorization_decision_present",
+        "receiving_clinic_review_record_present",
+        "appointment_record_present"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_record_key",
+    "synthetic",
+    "source_pdf",
+    "referral",
+    "identity_observations",
+    "registration",
+    "insurance_cards",
+    "benefits_responses",
+    "orders",
+    "clinical_assessments",
+    "diagnostic_tests",
+    "prior_test_history",
+    "clinical_context",
+    "documented_authorization_events",
+    "documented_specialty_review_events",
+    "documented_appointment_events",
+    "source_transfer_log",
+    "source_pages",
+    "source_inventory"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/tennr/patient_data_schema.json",
+  "title": "Tennr synthetic referral source evidence",
+  "description": "Version 1.0.0: source evidence only, not evaluated rules or workqueue routing."
+}

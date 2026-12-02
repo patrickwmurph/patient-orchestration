@@ -1,0 +1,17 @@
+# JSON import contract v3
+One JSON per packet, plus original combined patient PDF. External extraction chat may use a different shape; write a deterministic adapter and validate, do not silently discard fields. Canonical shape below; no computed outcomes, queue names, approval or clearance in packet fixture. All source facts retain exact raw text/value, normalized value, 1-based combined PDF page, document key and group key. Multiple facts per field allowed. Missing facts omitted or null; explicit negative only if documented. Preserve unrecognized facts and raw manifest; do not infer signs, dates or interpretations. Manual extraction corrections supplied separately with original value and reason; audit on import.
+```json
+{"schema_version":"3.0","fixture_key":"example-only","pdf_file":"example.pdf","received_at":null,"documents":[{"key":"doc1","kind":"registration","page_start":1,"page_end":1}],"observations":[{"key":"obs1","document_key":"doc1","group_key":"registration1","field_key":"patient.name","raw":"Example Name","value":"Example Name","page":1,"issuer_scope":null}],"extraction_corrections":[]}
+```
+Required group kinds and field keys (prefixes group facts; each report/assessment/order gets distinct group_key):
+- identity: patient.name, patient.dob, id.packet, id.mrn, id.member; source kind referral/order/registration/clinical/card/benefits, issuer_scope for IDs.
+- insurance: insurance.payer, insurance.product, insurance.member_id; benefits.response_date, benefits.active_on_evaluation_date, benefits.start_date, benefits.end_date, benefits.member_id, benefits.product, benefits.payer.
+- order: order.procedure, order.indication, order.date, order.signed, order.provider; separate consult group.
+- assessment: assessment.date, assessment.signed, assessment.symptom_course, assessment.exertional_chest_discomfort, assessment.exertional_dyspnea, assessment.nonexertional_complaint, assessment.ischemia_concern, assessment.urgent_review_requested, assessment.urgent_reason, assessment.expedited_review_requested, assessment.material_symptom_increase_date, assessment.ordinary_timing, assessment.priority_relevant, assessment.relevant_history.
+- report: test.type (resting_ecg/exercise_ecg/stress_echo), test.date, test.complete, test.clinician_interpreted, test.interpretation (explicit clinician wording), test.report_present.
+- prior history: history.signed, history.date, history.recent_stress_echo (yes/no/unknown), history.stress_echo_date, history.material_change_after_test, history.repeat_explanation, history.resting_ecg_branch_excluded, history.exercise_ecg_branch_excluded (only explicit signed history proving exclusion).
+Use booleans or null for documented flags; ISO dates; exact plan text; preserve raw wording. Do not join facts across separate groups to manufacture a complete report. Rule evaluator must inspect conflicts, missingness, document type and date. Store raw JSON plus normalized observations. Validate unique local keys, PDF existence and page bounds, document references and field types; stage failures visible. Expected outcomes in separate test-only folder. No patient files included in this package.
+
+**V3 build note:**
+- The supplied fixtures use extraction schema 1.0.0 (`data/patient_data_schema.json`), not the canonical shape above. They are imported via the deterministic adapter described in docs/12 (approved).
+- Fixtures live in `data/json/*.json` and `data/pdfs/*.pdf`. Expected outcomes are test-only, in `tests/expected/`.

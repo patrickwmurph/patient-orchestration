@@ -1,0 +1,38 @@
+{
+  "name": "northpoint-referral-workbench",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Northpoint referral operations workbench V3 \u2014 interview mock with synthetic data only",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "db:init": "tsx scripts/db-init.ts",
+    "db:stage": "tsx scripts/db-stage.ts",
+    "db:reset": "tsx scripts/db-reset.ts",
+    "db:load-all": "tsx scripts/db-load-all.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-ten.ts",
+    "verify:pdf": "tsx scripts/verify-pdf-evidence.mts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "pdfjs-dist": "^6.5.438",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_record_key": "packet-01",
+  "synthetic": true,
+  "source_pdf": {
+    "filename": "Patient_01_Tessa_Lornwell.pdf",
+    "page_count": 9,
+    "sha256": "49410795e700ef00dfa03e8ee0d708d8c49f99bfc399f331d6ecb665bd8dc9cb"
+  },
+  "referral": {
+    "packet_id": null,
+    "received_date": "2026-09-21",
+    "received_time_local": null,
+    "transmission_sent_local": "2026-09-21T09:06:00",
+    "transmission_timezone_label": "ET",
+    "compilation_date": null,
+    "referring_organization": "Westbridge Primary Care",
+    "receiving_organization": "Northpoint Regional Health - Cardiology Intake",
+    "source_pages": [
+      1,
+      3
+    ],
+    "subject": "Cardiology Referral and Stress Echo Order"
+  },
+  "identity_observations": [
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 1,
+      "source_section": "fax_cover",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 1,
+      "source_section": "fax_cover",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-21",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 4,
+      "source_section": "resting_ecg_report",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 4,
+      "source_section": "resting_ecg_report",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 5,
+      "source_section": "clinical_note",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 5,
+      "source_section": "clinical_note",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 6,
+      "source_section": "clinical_note_history",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 6,
+      "source_section": "clinical_note_history",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 7,
+      "source_section": "clinical_note_assessment",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 7,
+      "source_section": "clinical_note_assessment",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 8,
+      "source_section": "clinical_note_signoff",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 8,
+      "source_section": "clinical_note_signoff",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 9,
+      "source_section": "insurance_card",
+      "source_label": "PATIENT header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-21",
+      "source_page": 9,
+      "source_section": "insurance_card",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7005",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "MRN"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7005",
+      "source_page": 5,
+      "source_section": "clinical_note",
+      "source_label": "MRN"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-71043",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Member ID"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-71043",
+      "source_page": 9,
+      "source_section": "insurance_card",
+      "source_label": "MEMBER ID"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-12",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Patient name"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-21",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Tessa Lornwell",
+      "source_page": 9,
+      "source_section": "insurance_card",
+      "source_label": "MEMBER"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1958-06-21",
+      "source_page": 9,
+      "source_section": "insurance_card",
+      "source_label": "DOB"
+    }
+  ],
+  "registration": {
+    "source_page": 3,
+    "patient_name": "Tessa Lornwell",
+    "date_of_birth": "1958-06-21",
+    "mrn": "NRH-SYN-7005",
+    "packet_id": null,
+    "product": "Summit Crest Medicare Advantage",
+    "member_id": "SCMA-SYN-71043",
+    "subscriber": "Self",
+    "coverage_order": "Primary",
+    "coverage_verification_text": "Pending current E&B check",
+    "registration_status_text": "New; pending document review",
+    "location_preference": "North outpatient clinic",
+    "location_source_pages": [
+      5,
+      6
+    ],
+    "address": "8 Impossible Birch Lane, Larch, MI 00000",
+    "phone": "555-010-2844",
+    "preferred_language": "English",
+    "referring_office_fax": "555-010-9356",
+    "source_assigned_team_text": "Intake"
+  },
+  "insurance_cards": [
+    {
+      "source_page": 9,
+      "patient_name": "Tessa Lornwell",
+      "date_of_birth": "1958-06-21",
+      "product": "Summit Crest Medicare Advantage",
+      "member_id": "SCMA-SYN-71043",
+      "group": "SYN-MA-41"
+    }
+  ],
+  "benefits_responses": [],
+  "orders": [
+    {
+      "local_order_key": "packet-01-consult",
+      "service_type": "consult",
+      "service_name": "New-patient cardiology consultation",
+      "indication_text": "Exertional chest discomfort",
+      "requested_timing_text": null,
+      "signed": true,
+      "signed_date": "2026-09-20",
+      "signer": "Rohan Devlin, MD",
+      "signature_text": "Electronically signed by Rohan Devlin, MD",
+      "referring_clinician_npi": "1000000003",
+      "referring_clinician_office": "61 Unbuilt Meadow Street, Larch, MI 00000",
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": [
+        {
+          "event_type": "signed",
+          "date": "2026-09-18",
+          "time_local": "15:40",
+          "source_page": 8,
+          "source_text": "Consult order signed; Final"
+        }
+      ]
+    },
+    {
+      "local_order_key": "packet-01-diagnostic",
+      "service_type": "diagnostic",
+      "service_name": "Stress echocardiogram",
+      "indication_text": "Exertional chest discomfort",
+      "requested_timing_text": "Next available after intake review",
+      "signed": true,
+      "signed_date": "2026-09-20",
+      "signer": "Rohan Devlin, MD",
+      "signature_text": "Electronically signed by Rohan Devlin, MD",
+      "referring_clinician_npi": "1000000003",
+      "referring_clinician_office": "61 Unbuilt Meadow Street, Larch, MI 00000",
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": [
+        {
+          "event_type": "signed",
+          "date": "2026-09-18",
+          "time_local": "15:42",
+          "source_page": 8,
+          "source_text": "Stress echo order signed; Final"
+        }
+      ]
+    }
+  ],
+  "clinical_assessments": [
+    {
+      "assessment_date": "2026-09-18",
+      "document_type": "clinical_note",
+      "signed": true,
+      "signer": "Rohan Devlin, MD",
+      "final": true,
+      "symptom": "chest discomfort",
+      "trigger": "brisk walking or stairs",
+      "duration_text": "approximately six weeks",
+      "course_text": "More frequent over six weeks; improves with rest; no symptoms at rest recorded",
+      "symptom_change_date": null,
+      "exertional_worsening_documented": true,
+      "rest_symptom_evidence": "not_reported",
+      "new_rest_episode_documented": null,
+      "rest_episode_date": null,
+      "clinician_requested_review": null,
+      "clinician_concern_for_possible_coronary_ischemia": null,
+      "syncope_evidence": "denied",
+      "exertional_chest_discomfort": true,
+      "exertional_dyspnea": true,
+      "relieved_by_rest": true,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": null,
+      "prior_assessment_date": null,
+      "history_text": "The patient presents for intermittent exertional chest discomfort over approximately six weeks. Episodes occur with brisk walking, last several minutes, and improve with rest. The patient has not described syncope or a sustained episode at rest. The current visit is to review symptoms and arrange specialty evaluation. The patient is followed for hypertension and dyslipidemia. She reports taking chronic medications as listed in the chart. The office obtained an ECG today and discussed a cardiology consultation and stress echocardiogram order. Scheduling and payer steps will be coordinated by the receiving clinic. Episodes first became noticeable during longer walks in early August. They now occur with brisk walking or climbing stairs and settle after the patient stops. She estimates several episodes per week. She has not identified a clear food-related trigger and has not recorded symptoms at rest. The patient limits outdoor walks because of uncertainty about when symptoms will begin. She continues ordinary household tasks. No emergency evaluation was reported before this visit. She asked whether the test could be scheduled at the north clinic, which is closer to her home.",
+      "assessment_text": "1. Exertional chest discomfort: refer for new-patient cardiology evaluation. Stress echocardiogram ordered separately. The PCP discussed urgent symptoms and the need for prompt care if symptoms change; detailed instructions remain in the treating chart. 2. Hypertension: continue current plan pending routine follow-up with primary care. Medication reconciliation is advised at the specialty visit. 3. Dyslipidemia: recent lipid results reviewed in the chart. Continue management with primary care. Send prior results with the referral to reduce duplicate requests.",
+      "source_pages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "symptom_type": "chest_discomfort",
+      "symptom_improves_with_rest": true,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "worsening",
+      "material_symptom_increase_documented": null,
+      "change_frequency_increased": true,
+      "lower_exertional_threshold_documented": null,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": null,
+      "symptom_duration_weeks": 6,
+      "worsening_duration_days": null,
+      "postprandial_seated_discomfort_documented": null,
+      "rest_symptom_evidence_text": "Pain at rest not reported; no sustained episode at rest described."
+    }
+  ],
+  "diagnostic_tests": [
+    {
+      "test_type": "resting_ecg",
+      "study_date": "2026-09-18",
+      "ordered_date": null,
+      "report_availability": "attached",
+      "final_report": true,
+      "clinician_interpretation": "Sinus rhythm with nonspecific ST-T changes. No prior tracing was available in this export for automated comparison. Final interpretation was reviewed by the ordering clinician.",
+      "reference_description": null,
+      "measurements_text": "Ventricular rate 76 beats/min PR interval 162 ms QRS duration 94 ms QT / QTc 382 / 430 ms Axis Normal in source report",
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": null,
+      "source_pages": [
+        4,
+        8
+      ],
+      "documented_finding_terms": [
+        "nonspecific_st_t_changes",
+        "sinus_rhythm"
+      ],
+      "reference_finding_terms": [],
+      "report_present_in_packet": true,
+      "measurements_present_in_packet": true,
+      "clinician_interpretation_present_in_packet": true,
+      "ordered_documented": null,
+      "study_relationship": "supporting_study"
+    }
+  ],
+  "prior_test_history": [],
+  "clinical_context": {
+    "history_text": "No known medication allergies are documented. Prior surgery: appendectomy in remote history. Family history includes coronary disease in a first-degree relative. The patient reports no current tobacco use. Alcohol use is occasional. She is able to attend appointments at the main clinic but prefers the north site when available.",
+    "history_source_pages": [
+      6
+    ],
+    "medications_text": "Medication Directions Amlodipine 5 mg By mouth once daily Atorvastatin 20 mg By mouth once daily Aspirin 81 mg Listed in chart; confirm with patient Vitamin D supplement Daily per chart",
+    "medications_source_pages": [
+      6
+    ],
+    "vitals_text": "Blood pressure 136/78 mmHg Pulse 76 beats/min Respiratory rate 16/min Height / weight 166 cm / 73 kg Resting SpO2 97% on room air",
+    "vitals_source_pages": [
+      5
+    ],
+    "other_results": [
+      {
+        "source_pages": [
+          8
+        ],
+        "text": "Date Test Value / status 09/18/2026 ECG Final report attached 09/18/2026 Blood pressure 136/78 mmHg 06/03/2026 Total cholesterol 184 mg/dL 06/03/2026 LDL cholesterol 101 mg/dL 04/17/2026 Creatinine 0.88 mg/dL 04/17/2026 Glucose 96 mg/dL"
+      }
+    ]
+  },
+  "documented_authorization_events": [],
+  "documented_specialty_review_events": [],
+  "documented_appointment_events": [],
+  "source_transfer_log": [
+    {
+      "source_page": 8,
+      "text": "Time Event Status 09/18 15:40 Consult order signed Final 09/18 15:42 Stress echo order signed Final 09/21 09:06 Outside referral fax sent Complete 09/21 09:12 Epic work queue entry Awaiting intake review"
+    }
+  ],
+  "source_pages": [
+    {
+      "page_number": 1,
+      "document_type": "fax_cover",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nFAX TRANSMISSION\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 1 of 2\nSynthetic document created for interview purposes. Not a real patient.\nFAX COVER SHEET\nTo\nNorthpoint Regional Health - Cardiology Intake\nFrom\nWESTBRIDGE PRIMARY CARE\nSent\n09/21/2026 09:06 ET\nPages including cover\n2\nSubject\nCardiology Referral and Stress Echo Order\nTRANSMISSION NOTES\nAttached are the referral documents for intake review. Please contact the referring office if information is incomplete or if a corrected order\nis needed.\nThis fax is a synthetic example. No information on this page may be used for clinical care, insurance transactions, or patient contact.\nFax server: SYNTHETIC-REFERRAL-GATEWAY  |  Transmission status: COMPLETE"
+    },
+    {
+      "page_number": 2,
+      "document_type": "order_form",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nFAXED ORDER FORM\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 2 of 2\nSynthetic document created for interview purposes. Not a real patient.\nCardiology Referral and Stress Echo Order\nPATIENT / REFERRING PROVIDER\nPatient\nTessa Lornwell\nDOB\n06/12/1958\nReferring clinician\nRohan Devlin, MD\nNPI\n1000000003\nOffice\n61 Unbuilt Meadow Street, Larch, MI 00000\nCONSULT REFERRAL\nVisit type\nNew-patient cardiology consult\nReason\nExertional chest discomfort\nDIAGNOSTIC ORDER\nTest\nStress echocardiogram\nRequested timing\nNext available after intake review\nAUTHENTICATION\nSignature\nElectronically signed by Rohan Devlin, MD\nDate signed\n09/20/2026"
+    },
+    {
+      "page_number": 3,
+      "document_type": "registration",
+      "raw_text": "CARDIOLOGY INTAKE SYSTEM\nPATIENT REGISTRATION\nPATIENT: Tessa Lornwell   |   DOB: 06/21/1958\nPrinted 09/21/2026  |  Page 1 of 1\nSynthetic document created for interview purposes. Not a real patient.\nPatient Face Sheet\nREGISTRATION\nMRN\nNRH-SYN-7005\nPatient name\nTessa Lornwell\nDate of birth\n06/21/1958\nAddress\n8 Impossible Birch Lane, Larch, MI 00000\nPreferred phone\n555-010-2844\nPreferred language\nEnglish\nCOVERAGE\nPrimary payer\nSummit Crest Medicare Advantage\nMember ID\nSCMA-SYN-71043\nCoverage order\nPrimary\nSubscriber\nSelf\nCoverage verified\nPending current E&B check\nREFERRAL\nSource\nWestbridge Primary Care\nService\nConsult and stress echocardiogram\nReceived date\n09/21/2026\nIntake status\nNew; pending document review\nCONTACT AND ROUTING\nEmergency contact\nNot supplied with referral\nReferring office fax\n555-010-9356\nAssigned team\nIntake"
+    },
+    {
+      "page_number": 4,
+      "document_type": "resting_ecg_report",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nCLINICAL RECORD\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 1 of 5\nSynthetic document created for interview purposes. Not a real patient.\n12-Lead ECG Report\nTest date 09/18/2026 | Referring office Westbridge Primary Care\nMEASUREMENTS\nVentricular rate\n76 beats/min\nPR interval\n162 ms\nQRS duration\n94 ms\nQT / QTc\n382 / 430 ms\nAxis\nNormal in source report\nINTERPRETATION\nSinus rhythm with nonspecific ST-T changes. No prior tracing was available in this export for automated comparison. Final interpretation\nwas reviewed by the ordering clinician.\nTRACING\nDevice tracing is included below. Measurements and final interpretation are recorded above.\nSCHEMATIC TRACING - NON-DIAGNOSTIC\nI\nII\nIII\naVR\nV1\nV5"
+    },
+    {
+      "page_number": 5,
+      "document_type": "clinical_note",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nCLINICAL RECORD\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 2 of 5\nSynthetic document created for interview purposes. Not a real patient.\nPrimary Care Progress Note\nEncounter 09/18/2026 | PCP Rohan Devlin, MD | MRN NRH-SYN-7005\nCHIEF COMPLAINT / HISTORY OF PRESENT ILLNESS\nThe patient presents for intermittent exertional chest discomfort over approximately six weeks. Episodes occur with brisk walking, last\nseveral minutes, and improve with rest. The patient has not described syncope or a sustained episode at rest. The current visit is to\nreview symptoms and arrange specialty evaluation.\nThe patient is followed for hypertension and dyslipidemia. She reports taking chronic medications as listed in the chart. The office\nobtained an ECG today and discussed a cardiology consultation and stress echocardiogram order. Scheduling and payer steps will be\ncoordinated by the receiving clinic.\nVITALS\nBlood pressure\n136/78 mmHg\nPulse\n76 beats/min\nRespiratory rate\n16/min\nHeight / weight\n166 cm / 73 kg\nResting SpO2\n97% on room air\nREVIEW OF SYSTEMS\nCardiovascular: exertional discomfort as above; no reported palpitations or fainting. Respiratory: no resting shortness of breath.\nGastrointestinal: no persistent nausea. Constitutional: no fever. Remaining review was limited to symptoms addressed during this\nencounter.\nSYMPTOM CHRONOLOGY AND ACTIVITY\nEpisodes first became noticeable during longer walks in early August. They now occur with brisk walking or climbing stairs and settle after\nthe patient stops. She estimates several episodes per week. She has not identified a clear food-related trigger and has not recorded\nsymptoms at rest.\nThe patient limits outdoor walks because of uncertainty about when symptoms will begin. She continues ordinary household tasks. No\nemergency evaluation was reported before this visit. She asked whether the test could be scheduled at the north clinic, which is closer to\nher home.\nASSOCIATED SYMPTOM CHECKLIST\nShortness of breath\nOccasional with exertion\nSyncope\nDenied\nPalpitations\nNot reported\nLeg swelling\nDenied\nNausea\nDenied during episodes\nPain at rest\nNot reported\nChange since onset\nMore frequent over six weeks"
+    },
+    {
+      "page_number": 6,
+      "document_type": "clinical_note_history",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nCLINICAL RECORD\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 3 of 5\nSynthetic document created for interview purposes. Not a real patient.\nPrimary Care Progress Note - History\nEncounter 09/18/2026 | Continued from prior page\nPROBLEM LIST\nProblem\nStatus\nHypertension\nChronic; treated\nDyslipidemia\nChronic; treated\nFamily history of coronary disease\nDocumented\nExertional chest discomfort\nCurrent referral reason\nCURRENT MEDICATIONS\nMedication\nDirections\nAmlodipine 5 mg\nBy mouth once daily\nAtorvastatin 20 mg\nBy mouth once daily\nAspirin 81 mg\nListed in chart; confirm with patient\nVitamin D supplement\nDaily per chart\nOTHER HISTORY\nNo known medication allergies are documented. Prior surgery: appendectomy in remote history. Family history includes coronary disease\nin a first-degree relative. The patient reports no current tobacco use. Alcohol use is occasional. She is able to attend appointments at the\nmain clinic but prefers the north site when available.\nPAST / FAMILY / SOCIAL HISTORY\nPrior surgery\nRemote appendectomy\nHospitalization\nNone in the last year\nFamily history\nFirst-degree relative with coronary disease\nTobacco\nNo current use\nAlcohol\nOccasional\nExercise\nWalking, now limited by symptoms\nPreferred location\nNorth outpatient clinic\nMEDICATION RECONCILIATION\nThe patient reports taking amlodipine and atorvastatin regularly. Aspirin appears on the historical chart list; current use should be\nconfirmed at the cardiology visit. No medication change was made during this PCP visit. The medication list and allergy status were\nprinted with the referral.\nOutside medication fills and over-the-counter products were not independently verified in this export. The specialty team should complete\nits usual reconciliation during registration and consultation."
+    },
+    {
+      "page_number": 7,
+      "document_type": "clinical_note_assessment",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nCLINICAL RECORD\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 4 of 5\nSynthetic document created for interview purposes. Not a real patient.\nPrimary Care Progress Note - Assessment\nEncounter 09/18/2026 | Continued from prior page\nEXAMINATION\nGeneral: alert and in no visible distress. Heart: regular rate and rhythm. Lungs: clear to auscultation. Extremities: no edema. Neurologic:\nno focal concern documented during this visit.\nASSESSMENT AND PLAN\n1. Exertional chest discomfort: refer for new-patient cardiology evaluation. Stress echocardiogram ordered separately. The PCP\ndiscussed urgent symptoms and the need for prompt care if symptoms change; detailed instructions remain in the treating chart.\n2. Hypertension: continue current plan pending routine follow-up with primary care. Medication reconciliation is advised at the specialty\nvisit.\n3. Dyslipidemia: recent lipid results reviewed in the chart. Continue management with primary care. Send prior results with the referral to\nreduce duplicate requests.\nORDERS / REFERRALS\nSpecialty referral\nCardiology - new patient consult\nDiagnostic order\nStress echocardiogram\nRouting\nNorthpoint cardiology intake\nDETAILED EXAMINATION\nConstitutional\nWell appearing at rest\nHead / neck\nNo acute finding recorded\nCardiac\nRegular rhythm; no new murmur documented\nPulmonary\nNormal work of breathing in clinic\nAbdomen\nNo acute finding recorded\nExtremities\nNo edema\nNeurologic\nAlert and oriented\nSkin\nWarm and dry\nDECISION AND FOLLOW-UP\nThe PCP explained that the cardiology team will review the referral and test order, confirm the clinical history, and decide the next steps.\nThe office will send the ECG report and recent chart results with the referral. The patient was given instructions from the treating clinician\nabout seeking urgent evaluation if symptoms change.\nThe PCP requested an acknowledgment from the cardiology clinic when the referral is accepted. If scheduling cannot proceed, the\nreceiving team should state the reason and the information needed from the referring office."
+    },
+    {
+      "page_number": 8,
+      "document_type": "clinical_note_signoff",
+      "raw_text": "WESTBRIDGE PRIMARY CARE\nCLINICAL RECORD\nPATIENT: Tessa Lornwell   |   DOB: 06/12/1958\nPrinted 09/21/2026  |  Page 5 of 5\nSynthetic document created for interview purposes. Not a real patient.\nPrimary Care Record - Results and Signoff\nChart extract printed 09/21/2026\nPRIOR RESULT HISTORY\nDate\nRecord\nSummary\n09/18/2026\n12-lead ECG\nReport attached in this PDF\n06/03/2026\nLipid profile\nReviewed by PCP\n04/17/2026\nComprehensive metabolic panel\nReviewed in primary care\n01/12/2026\nAnnual visit\nBlood pressure and medication review\nSCHEDULING HANDOFF\nThe PCP office sent the consult referral and test order to the receiving cardiology clinic. The receiving clinic should reconcile patient\nidentity and order details with its own registration record before scheduling or authorization work. Corrected information may be sent later\nas a separate fax.\nThis chart export does not state that a payer authorization has been obtained. The consult and imaging order are separate services and\nmay follow different operational paths.\nAUTHENTICATION\nNote status\nFinal\nElectronically signed\nRohan Devlin, MD 09/18/2026\nSource\nWestbridge Primary Care EHR print view\nRECENT MEASUREMENTS\nDate\nTest\nValue / status\n09/18/2026\nECG\nFinal report attached\n09/18/2026\nBlood pressure\n136/78 mmHg\n06/03/2026\nTotal cholesterol\n184 mg/dL\n06/03/2026\nLDL cholesterol\n101 mg/dL\n04/17/2026\nCreatinine\n0.88 mg/dL\n04/17/2026\nGlucose\n96 mg/dL\nREFERRAL TRANSFER LOG\nTime\nEvent\nStatus\n09/18 15:40\nConsult order signed\nFinal\n09/18 15:42\nStress echo order signed\nFinal\n09/21 09:06\nOutside referral fax sent\nComplete\n09/21 09:12\nEpic work queue entry\nAwaiting intake review"
+    },
+    {
+      "page_number": 9,
+      "document_type": "insurance_card",
+      "raw_text": "INBOUND DOCUMENT IMAGING\nINSURANCE CARD SCAN\nPATIENT: Tessa Lornwell   |   DOB: 06/21/1958\nPrinted 09/21/2026  |  Page 1 of 1\nSynthetic document created for interview purposes. Not a real patient.\nInsurance card - front and back\nFRONT  |  SUMMIT CREST MEDICARE ADVANTAGE\nPLAN\nSummit Crest Medicare Advantage\nMEMBER\nTessa Lornwell\nDOB\n06/21/1958\nMEMBER ID\nSCMA-SYN-71043\nGROUP\nSYN-MA-41\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING\nBACK  |  SUMMIT CREST MEDICARE ADVANTAGE\nPROVIDER SERVICES\n555-010-9000\nCLAIMS\nUse fictional payer portal\nNOTICE\nFor interview use only; no valid coverage\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING"
+    }
+  ],
+  "source_inventory": {
+    "referral_transmission_present": true,
+    "order_form_present": true,
+    "registration_present": true,
+    "clinical_note_present": true,
+    "insurance_card_present": true,
+    "dated_benefits_response_present": false,
+    "signed_prior_test_history_present": false,
+    "authorization_decision_present": false,
+    "receiving_clinic_review_record_present": false,
+    "appointment_record_present": false
+  }
+}

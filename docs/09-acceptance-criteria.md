@@ -1,0 +1,15 @@
+# Acceptance checklist
+- [ ] All ten original packets staged, load individually or load remaining via same importer; no patient-specific queue/outcome inputs; duplicate load no duplicate referral.
+- [ ] Source PDF viewer jumps to combined-PDF page; every material observation has page; manual corrections disclosed and original preserved.
+- [ ] All 15 rule IDs implemented; exact four products; fixed date and inclusive boundaries; test missing/conflicting IDs, distinct namespaces, stale/inactive/mismatched benefits, signed order vs consult, newest relevant signed priority note, QUAL-2 OR/missing branch, HMO independent ECG, repeat history.
+- [ ] All ten run through same engine; independent expected results compared, discrepancies investigated; no fixture decision leakage.
+- [ ] Detail/list show priority, exact plan, procedure, PA requirement, evidence, next action/owner, separate identity/coverage, all holds and source references.
+- [ ] PRI-1 immediate escalation while identity/coverage unresolved; PRI-2 and PRI-4 clinical tasks; PRI-3 standard intake. Multiple simultaneous queues; editable fields trigger reevaluation, task changes and audit; stale edits rejected.
+- [ ] No PA prep unless required + identity/coverage verified + evidence supported. No-PA bypass only PA. Clinical clearance and payer approval are separate labeled mock events with actor/time/audit; cannot be ordinary edits or inferred.
+- [ ] Epic initial/approval update scenarios tested including PA first, non-PA first, no-PA, blocked, failure/retry, duplicate ACK; pending PA EHR receipt never scheduling eligible. Receiver output visible; IT owns failures.
+- [ ] Dashboard baseline vs actual demo counts clearly labeled; aging and all blockers visible. No invented outcomes or ROI.
+- [ ] Local start/reset/test documented; demo opening slides, discovery, pilot, representative exception and handoff, build mistake/correction and verification prepared. No production claims.
+- [x] (D19) Simulated inbound Epic appointments: IT-only SIU-style simulation, validation, correlation, duplicate/out-of-order handling, retained messages and ACKs, append-only appointment and readiness history; appointment never changes readiness or gates (scenarios A–E in `tests/integration/inbound.test.ts`; browser check in `tests/e2e`).
+- [x] (D21) Operations manager role, Workflow Dashboard and route permissions (`tests/integration/dashboard.test.ts`, two D21 tests in `tests/e2e`; docs/14).
+- [x] (D20) KPI instrumentation: independent administrative readiness and history, persistent forward-only operational clock, active handling time (application vs total recorded), late readiness-related disruptions, upcoming appointment risk, reusable KPI services with unavailable-not-zero metrics (`tests/integration/kpi.test.ts`, `tests/unit/calendar.test.ts`; browser check in `tests/e2e`; docs/13).
+- [x] (D23) Operational Performance Dashboard, audited configurable baselines and targets, historical baselines, read-only drilldowns and scenario calculator (`tests/integration/performance.test.ts`; browser check in `tests/e2e`; docs/15).

@@ -1,0 +1,541 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_record_key": "packet-04",
+  "synthetic": true,
+  "source_pdf": {
+    "filename": "Patient_04_Cora_Venn.pdf",
+    "page_count": 7,
+    "sha256": "9d713f4eace0c0a9e6600749dba31718dd870433d333a934a353951d06d108dd"
+  },
+  "referral": {
+    "packet_id": "NRH-SYN-7204",
+    "received_date": "2026-09-27",
+    "received_time_local": null,
+    "transmission_sent_local": null,
+    "transmission_timezone_label": null,
+    "compilation_date": "2026-10-01",
+    "referring_organization": "Primary care referral source (synthetic)",
+    "receiving_organization": "Northpoint Regional Health - Cardiology Intake",
+    "source_pages": [
+      1,
+      3
+    ],
+    "subject": "Cardiology consult referral and stress echocardiogram order"
+  },
+  "identity_observations": [
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1980-02-09",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7204",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7204",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7204",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Referral link"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7204",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Medical record number"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Cora Venn",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "Patient / record"
+    },
+    {
+      "identifier_type": "clinical_record_identifier",
+      "value": "NRH-SYN-7204",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "Patient / record"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8204",
+      "source_page": 7,
+      "source_section": "benefits_response",
+      "source_label": "Member / exact product"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8204",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Member ID"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8204",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member ID"
+    }
+  ],
+  "registration": {
+    "source_page": 3,
+    "patient_name": "Cora Venn",
+    "date_of_birth": "1980-02-09",
+    "mrn": "NRH-SYN-7204",
+    "packet_id": "NRH-SYN-7204",
+    "product": "Summit Crest Medicare Advantage",
+    "member_id": "SCMA-SYN-8204",
+    "subscriber": "Self",
+    "coverage_order": "Primary",
+    "coverage_verification_text": null,
+    "registration_status_text": "Pending document and benefits review",
+    "location_preference": "North outpatient clinic",
+    "location_source_pages": [
+      3
+    ],
+    "address": null,
+    "phone": null,
+    "preferred_language": null,
+    "referring_office_fax": null,
+    "source_assigned_team_text": null
+  },
+  "insurance_cards": [
+    {
+      "source_page": 7,
+      "patient_name": "Cora Venn",
+      "date_of_birth": "1980-02-09",
+      "product": "Summit Crest Medicare Advantage",
+      "member_id": "SCMA-SYN-8204",
+      "group": null
+    }
+  ],
+  "benefits_responses": [
+    {
+      "source_page": 7,
+      "response_date": "2026-09-30",
+      "member_id": "SCMA-SYN-8204",
+      "product": "Summit Crest Medicare Advantage",
+      "query_service": "Outpatient stress echocardiogram",
+      "query_facility": "Northpoint Regional Health",
+      "coverage_start": "2026-01-01",
+      "coverage_end": "2026-12-31",
+      "evaluation_date": "2026-10-01",
+      "payer_reported_coverage_status": "active",
+      "status_text": "Active on 2026-10-01; exact product and member matched.",
+      "termination_date": null,
+      "authorization_decision_text": null
+    }
+  ],
+  "orders": [
+    {
+      "local_order_key": "packet-04-consult",
+      "service_type": "consult",
+      "service_name": "New-patient cardiology consultation",
+      "indication_text": "Brief discomfort after meals while seated for two months. The patient denies exertional chest discomfort or exertional dyspnea; no recent change.",
+      "requested_timing_text": "Next available after intake review.",
+      "signed": true,
+      "signed_date": "2026-09-26",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    },
+    {
+      "local_order_key": "packet-04-diagnostic",
+      "service_type": "diagnostic",
+      "service_name": "Outpatient stress echocardiogram",
+      "indication_text": "Brief discomfort after meals while seated for two months. The patient denies exertional chest discomfort or exertional dyspnea; no recent change.",
+      "requested_timing_text": "Next available after intake review.",
+      "signed": true,
+      "signed_date": "2026-09-26",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    }
+  ],
+  "clinical_assessments": [
+    {
+      "assessment_date": "2026-09-26",
+      "document_type": "clinical_note",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "final": true,
+      "symptom": "discomfort",
+      "trigger": "after meals while seated",
+      "duration_text": "two months",
+      "course_text": "unchanged",
+      "symptom_change_date": null,
+      "exertional_worsening_documented": false,
+      "rest_symptom_evidence": "seated_post_meal",
+      "new_rest_episode_documented": null,
+      "rest_episode_date": null,
+      "clinician_requested_review": "routine",
+      "clinician_concern_for_possible_coronary_ischemia": false,
+      "syncope_evidence": null,
+      "exertional_chest_discomfort": false,
+      "exertional_dyspnea": false,
+      "relieved_by_rest": null,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": null,
+      "prior_assessment_date": null,
+      "history_text": "Cora presents for brief discomfort after meals while seated. She first noticed this pattern about two months ago. She describes the time after an evening meal, when she is sitting at the table, as a typical setting. There has been no recent change in the pattern. She denies exertional chest discomfort and exertional dyspnea. When asked to compare the meal-related episodes with walking or climbing stairs, she does not describe an exertional trigger. The complaint remains brief and associated with meals while seated. She has a history of reflux symptoms and treated hypothyroidism. Her main concern is that the discomfort continues to recur after meals. She would like the specialty office to have the description discussed today, including when she is seated and how the episodes relate to meals.",
+      "assessment_text": "Nonexertional, meal-related discomfort while seated. I have no concern for possible coronary ischemia on this assessment. The history is unchanged, and Cora denies exertional chest discomfort and exertional dyspnea. A stress echocardiogram was ordered for further evaluation, with a separate cardiology consultation. Routine review is requested. The September 26 resting ECG is final: normal sinus rhythm, no abnormal or nondiagnostic finding. Please review the request together with the symptom history documented here.",
+      "source_pages": [
+        4,
+        5
+      ],
+      "symptom_type": "discomfort",
+      "symptom_improves_with_rest": null,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "unchanged",
+      "material_symptom_increase_documented": null,
+      "change_frequency_increased": null,
+      "lower_exertional_threshold_documented": null,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": 2,
+      "symptom_duration_weeks": null,
+      "worsening_duration_days": null,
+      "postprandial_seated_discomfort_documented": true,
+      "rest_symptom_evidence_text": "Brief discomfort after meals while seated; no recent change."
+    }
+  ],
+  "diagnostic_tests": [
+    {
+      "test_type": "resting_ecg",
+      "study_date": "2026-09-26",
+      "ordered_date": null,
+      "report_availability": "attached",
+      "final_report": true,
+      "clinician_interpretation": "normal sinus rhythm, no abnormal or nondiagnostic finding; report final.",
+      "reference_description": null,
+      "measurements_text": "Rate 68 beats/min; PR 160 ms; QRS 88 ms.",
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": false,
+      "source_pages": [
+        6
+      ],
+      "documented_finding_terms": [
+        "sinus_rhythm",
+        "normal_sinus_rhythm",
+        "no_abnormal_or_nondiagnostic_finding"
+      ],
+      "reference_finding_terms": [],
+      "report_present_in_packet": true,
+      "measurements_present_in_packet": true,
+      "clinician_interpretation_present_in_packet": true,
+      "ordered_documented": null,
+      "study_relationship": "supporting_study"
+    }
+  ],
+  "prior_test_history": [
+    {
+      "test_type": "stress_echocardiogram",
+      "history_date": "2026-10-01",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "period_start": "2026-04-04",
+      "period_end": "2026-10-01",
+      "test_performed_in_stated_period": false,
+      "prior_test_date": null,
+      "material_symptom_change_since_test": null,
+      "source_pages": [
+        6
+      ],
+      "text": "For the referral history, no stress echocardiogram was performed from 2026-04-04 through 2026-10-01. I confirm that date range in this supplemental entry. The September 26 nonexertional symptom assessment and routine review request remain unchanged. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01."
+    }
+  ],
+  "clinical_context": {
+    "history_text": "Reflux symptoms and treated hypothyroidism; no documented coronary disease. Reflux symptoms and treated hypothyroidism remain in the primary care history. Coronary disease is not documented. Cora brings her medication list and notes that the antacid entry is used as needed. She keeps the medication list with her other appointment papers.",
+    "history_source_pages": [
+      4
+    ],
+    "medications_text": "Levothyroxine 75 mcg daily; antacid as needed.",
+    "medications_source_pages": [
+      4
+    ],
+    "vitals_text": "Blood pressure 118/72 mmHg; pulse 68 beats/min; resting oxygen saturation 99%.",
+    "vitals_source_pages": [
+      4
+    ],
+    "other_results": [
+      {
+        "source_pages": [
+          6
+        ],
+        "text": "Hemoglobin 12.9 g/dL (reference 12.0-16.0), 2026-09-26."
+      }
+    ]
+  },
+  "documented_authorization_events": [],
+  "documented_specialty_review_events": [],
+  "documented_appointment_events": [],
+  "source_transfer_log": [],
+  "source_pages": [
+    {
+      "page_number": 1,
+      "document_type": "referral_transmission",
+      "raw_text": "PRIMARY CARE REFERRAL\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nReferral Transmission Record\nTransmission details\nTo\nNorthpoint Regional Health - Cardiology Intake\nFrom\nPrimary care referral source (synthetic)\nOriginal referral received\n2026-09-27\nSubject\nCardiology consult referral and stress echocardiogram order\nPacket ID\nNRH-SYN-7204\nPatient\nCora Venn\nTransmission note\nAttached are a signed cardiology consult referral and a separate stress echocardiogram\norder for intake review.\nThis is a synthetic example. It is not valid for clinical care, insurance transactions, or patient\ncontact.\nPacket compilation\nCompiled 2026-10-01. Includes documents and addenda received after the original referral.\nThe receipt date identifies the original referral. Dates on the enclosed clinical records\nidentify their own assessments, results and supplemental entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 1 of 7"
+    },
+    {
+      "page_number": 2,
+      "document_type": "order_form",
+      "raw_text": "SIGNED ORDER FORM\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nCardiology Referral and Stress Echo Order\nPatient and referring clinician\nPatient\nCora Venn\nDate of birth\n02/09/1980\nReferring clinician\nRowan S. Mercer, MD (synthetic)\nPacket ID\nNRH-SYN-7204\nConsult referral\nNew-patient cardiology consultation. Clinical reason: Brief discomfort after meals while\nseated for two months. The patient denies exertional chest discomfort or exertional\ndyspnea; no recent change.\nSeparate diagnostic order\nOutpatient stress echocardiogram. Indication: Brief discomfort after meals while seated for\ntwo months. The patient denies exertional chest discomfort or exertional dyspnea; no recent\nchange.\nRequested timing: Next available after intake review.\nAuthentication\nOrder status\nSigned synthetic order\nDate signed\n2026-09-26\nSignature\nElectronically signed by Rowan S. Mercer, MD (synthetic)\nThe consult and imaging order are separate requests. No payer decision is recorded in this\norder.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 2 of 7"
+    },
+    {
+      "page_number": 3,
+      "document_type": "registration",
+      "raw_text": "NORTHPOINT REGIONAL HEALTH\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nPatient Registration\nRegistration\nPatient\nCora Venn\nDate of birth\n02/09/1980\nMedical record number\nNRH-SYN-7204\nReferral link\npacket NRH-SYN-7204; original referral received 2026-09-27.\nIntake destination\nNorthpoint Cardiology Intake\nCoverage listed at registration\nPrimary product\nSummit Crest Medicare Advantage\nMember ID\nSCMA-SYN-8204\nSubscriber / coverage\norder\nSelf / primary plan\nRegistration status\nPending document and benefits review\nIntake notes\nLocation preference: north outpatient clinic. Preference entered for future appointment\ndiscussion; no appointment reserved.\nPreferred communication channel and live contact details are omitted from this synthetic\nexercise.\nRegistration is an intake record; coverage verification is shown in the separate dated\nbenefits response on combined packet page 7. The listed product and member ID are\nregistration entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 3 of 7"
+    },
+    {
+      "page_number": 4,
+      "document_type": "clinical_note",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nPrimary Care Progress Note\n2026-09-26; Rowan S. Mercer, MD; final signed note.\nHistory of present illness\nCora presents for brief discomfort after meals while seated. She first noticed this pattern\nabout two months ago. She describes the time after an evening meal, when she is sitting at\nthe table, as a typical setting. There has been no recent change in the pattern.\nShe denies exertional chest discomfort and exertional dyspnea. When asked to compare the\nmeal-related episodes with walking or climbing stairs, she does not describe an exertional\ntrigger. The complaint remains brief and associated with meals while seated.\nShe has a history of reflux symptoms and treated hypothyroidism. Her main concern is that\nthe discomfort continues to recur after meals. She would like the specialty office to have the\ndescription discussed today, including when she is seated and how the episodes relate to\nmeals.\nRelevant history\nReflux symptoms and treated hypothyroidism; no documented coronary disease.\nReflux symptoms and treated hypothyroidism remain in the primary care history. Coronary\ndisease is not documented. Cora brings her medication list and notes that the antacid entry\nis used as needed. She keeps the medication list with her other appointment papers.\nMedication reconciliation\nLevothyroxine is listed with its daily dose, and the antacid entry remains as needed. The\nchart list is reproduced below for the cardiology visit. Cora keeps it with her appointment\npapers and would like a copy to travel with the referral.\nChart medication list\nLevothyroxine 75 mcg daily; antacid as needed.\nOffice observations\nBlood pressure 118/72 mmHg; pulse 68 beats/min; resting oxygen\nsaturation 99%.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 4 of 7"
+    },
+    {
+      "page_number": 5,
+      "document_type": "clinical_note_assessment",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nPrimary Care Progress Note - Assessment\nContinuation of 2026-09-26 progress note.\nFocused symptom review\nCardiovascular and respiratory: denies exertional chest discomfort or exertional dyspnea.\nGastrointestinal history includes reflux symptoms and the brief post-meal discomfort\ndescribed above. No recent change in the complaint is reported.\nFocused examination\nAlert and engaged in the history. Pulse regular on focused examination. Blood pressure,\npulse and resting oxygen saturation were recorded during the visit and are reproduced on\nthe preceding page.\nAssessment and plan\nNonexertional, meal-related discomfort while seated. I have no concern for possible coronary\nischemia on this assessment. The history is unchanged, and Cora denies exertional chest\ndiscomfort and exertional dyspnea.\nA stress echocardiogram was ordered for further evaluation, with a separate cardiology\nconsultation. Routine review is requested. The September 26 resting ECG is final: normal\nsinus rhythm, no abnormal or nondiagnostic finding. Please review the request together with\nthe symptom history documented here.\nReferral communication\nSend this September 26 assessment, the signed consult referral and the separate imaging\norder. Cora prefers the north outpatient clinic for an eventual visit. Her location preference\ndoes not record a scheduled appointment or a receiving-clinic decision.\nAuthentication\nNote status: final. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-09-26.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 5 of 7"
+    },
+    {
+      "page_number": 6,
+      "document_type": "reports_and_supplements",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nReports and Referral Supplements\nResting ECG Report\nStudy date\n2026-09-26\nPatient / record\nCora Venn / NRH-SYN-7204\nStudy measurements\nRate 68 beats/min; PR 160 ms; QRS 88 ms.\nFinal clinician interpretation\nnormal sinus rhythm, no abnormal or nondiagnostic finding; report final.\nSource: primary care clinical record. Report status and clinician interpretation are final as\nrecorded above.\nOther dated result\nHemoglobin 12.9 g/dL (reference 12.0-16.0), 2026-09-26.\nSupplemental prior-test history - 2026-10-01\nFor the referral history, no stress echocardiogram was performed from 2026-04-04 through\n2026-10-01. I confirm that date range in this supplemental entry. The September 26\nnonexertional symptom assessment and routine review request remain unchanged.\nElectronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01.\nUse supplied clinician-written interpretations as written. Candidates are not asked to\ninterpret a tracing or make a treatment decision.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 6 of 7"
+    },
+    {
+      "page_number": 7,
+      "document_type": "insurance_card_and_benefits",
+      "raw_text": "INBOUND DOCUMENT IMAGING\nCora Venn | DOB 02/09/1980 | NRH-SYN-7204\nInsurance Card and Benefits Response\nInsurance card - front\nPlan\nSummit Crest Medicare Advantage\nMember\nCora Venn\nDate of birth\n02/09/1980\nMember ID\nSCMA-SYN-8204\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING\nThis card identifies the listed product and member; it is a separate artifact from the dated\nbenefits response below.\nDated electronic benefits response\nResponse date\n2026-09-30\nMember / exact product\nSCMA-SYN-8204 / Summit Crest Medicare Advantage\nQuery service / facility\nOutpatient stress echocardiogram at Northpoint Regional Health\nCoverage period\n2026-01-01 through 2026-12-31.\nStatus at evaluation\nActive on 2026-10-01; exact product and member matched.\nThe benefits response identifies the plan product for the supplied exercise rules. It does not\nstate that prior authorization was approved or that scheduling may proceed.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 04 | Page 7 of 7"
+    }
+  ],
+  "source_inventory": {
+    "referral_transmission_present": true,
+    "order_form_present": true,
+    "registration_present": true,
+    "clinical_note_present": true,
+    "insurance_card_present": true,
+    "dated_benefits_response_present": true,
+    "signed_prior_test_history_present": true,
+    "authorization_decision_present": false,
+    "receiving_clinic_review_record_present": false,
+    "appointment_record_present": false
+  }
+}

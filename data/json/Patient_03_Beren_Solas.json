@@ -1,0 +1,552 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_record_key": "packet-03",
+  "synthetic": true,
+  "source_pdf": {
+    "filename": "Patient_03_Beren_Solas.pdf",
+    "page_count": 7,
+    "sha256": "ed839d33f627c948e9a45f9ef338f744d271009d7ab8cf48ab25459acbbd65ad"
+  },
+  "referral": {
+    "packet_id": "NRH-SYN-7203",
+    "received_date": "2026-09-29",
+    "received_time_local": null,
+    "transmission_sent_local": null,
+    "transmission_timezone_label": null,
+    "compilation_date": "2026-10-01",
+    "referring_organization": "Primary care referral source (synthetic)",
+    "receiving_organization": "Northpoint Regional Health - Cardiology Intake",
+    "source_pages": [
+      1,
+      3
+    ],
+    "subject": "Cardiology consult referral and stress echocardiogram order"
+  },
+  "identity_observations": [
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7203",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1964-11-03",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Beren Solas",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7203",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7203",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7203",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Referral link"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7203",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Medical record number"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8203",
+      "source_page": 7,
+      "source_section": "benefits_response",
+      "source_label": "Member / exact product"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8203",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Member ID"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8203",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member ID"
+    }
+  ],
+  "registration": {
+    "source_page": 3,
+    "patient_name": "Beren Solas",
+    "date_of_birth": "1964-11-03",
+    "mrn": "NRH-SYN-7203",
+    "packet_id": "NRH-SYN-7203",
+    "product": "Summit Crest Medicare Advantage",
+    "member_id": "SCMA-SYN-8203",
+    "subscriber": "Self",
+    "coverage_order": "Primary",
+    "coverage_verification_text": null,
+    "registration_status_text": "Pending document and benefits review",
+    "location_preference": "Main outpatient clinic",
+    "location_source_pages": [
+      3
+    ],
+    "address": null,
+    "phone": null,
+    "preferred_language": null,
+    "referring_office_fax": null,
+    "source_assigned_team_text": null
+  },
+  "insurance_cards": [
+    {
+      "source_page": 7,
+      "patient_name": "Beren Solas",
+      "date_of_birth": "1964-11-03",
+      "product": "Summit Crest Medicare Advantage",
+      "member_id": "SCMA-SYN-8203",
+      "group": null
+    }
+  ],
+  "benefits_responses": [
+    {
+      "source_page": 7,
+      "response_date": "2026-09-30",
+      "member_id": "SCMA-SYN-8203",
+      "product": "Summit Crest Medicare Advantage",
+      "query_service": "Outpatient stress echocardiogram",
+      "query_facility": "Northpoint Regional Health",
+      "coverage_start": "2026-01-01",
+      "coverage_end": "2026-12-31",
+      "evaluation_date": "2026-10-01",
+      "payer_reported_coverage_status": "active",
+      "status_text": "Active on 2026-10-01; exact product and member matched.",
+      "termination_date": null,
+      "authorization_decision_text": null
+    }
+  ],
+  "orders": [
+    {
+      "local_order_key": "packet-03-consult",
+      "service_type": "consult",
+      "service_name": "New-patient cardiology consultation",
+      "indication_text": "Exertional chest pressure became more frequent on 2026-09-23 and now occurs during shorter walks; no rest episode documented.",
+      "requested_timing_text": "Expedited review requested.",
+      "signed": true,
+      "signed_date": "2026-09-28",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    },
+    {
+      "local_order_key": "packet-03-diagnostic",
+      "service_type": "diagnostic",
+      "service_name": "Outpatient stress echocardiogram",
+      "indication_text": "Exertional chest pressure became more frequent on 2026-09-23 and now occurs during shorter walks; no rest episode documented.",
+      "requested_timing_text": "Expedited review requested.",
+      "signed": true,
+      "signed_date": "2026-09-28",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    }
+  ],
+  "clinical_assessments": [
+    {
+      "assessment_date": "2026-09-28",
+      "document_type": "clinical_note",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "final": true,
+      "symptom": "chest pressure",
+      "trigger": "shorter walks",
+      "duration_text": null,
+      "course_text": "more frequent and occurs during shorter walks",
+      "symptom_change_date": "2026-09-23",
+      "exertional_worsening_documented": true,
+      "rest_symptom_evidence": "not_documented",
+      "new_rest_episode_documented": null,
+      "rest_episode_date": null,
+      "clinician_requested_review": "expedited",
+      "clinician_concern_for_possible_coronary_ischemia": null,
+      "syncope_evidence": "not_reported",
+      "exertional_chest_discomfort": true,
+      "exertional_dyspnea": null,
+      "relieved_by_rest": null,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": null,
+      "prior_assessment_date": null,
+      "history_text": "Beren presents to review a change in exertional chest pressure. On September 23, the pressure became more frequent and began occurring during shorter walks. He uses the walk from his home toward the neighborhood shops to explain the difference: he now notices the symptom earlier along the route than he did before the change. The change in walking tolerance is the reason for today's referral assessment. He is paying closer attention to how far he has walked when the pressure begins and wants the cardiology office to understand that the prior activity pattern has changed. No episode at rest is documented in the current history. An outside exercise ECG dated February 20 is referenced in the office record as 'equivocal.' The complete report was not sent with that record. The available reference does not include measurements or the final clinician interpretation. No current resting ECG report is available for this referral.",
+      "assessment_text": "Exertional chest pressure with a material symptom increase beginning 2026-09-23. I request expedited cardiology review. Outpatient stress echocardiogram ordered for the exertional symptoms, with a separate new-patient cardiology consultation. Please review the change described during shorter walks. The February 20 outside exercise ECG is referenced as 'equivocal,' but its full report, measurements and final interpretation are absent from this transfer. We do not have a current resting ECG report to send. The outside-test reference and the current symptom assessment are different records.",
+      "source_pages": [
+        4,
+        5
+      ],
+      "symptom_type": "chest_pressure",
+      "symptom_improves_with_rest": null,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "worsening",
+      "material_symptom_increase_documented": true,
+      "change_frequency_increased": true,
+      "lower_exertional_threshold_documented": true,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": null,
+      "symptom_duration_weeks": null,
+      "worsening_duration_days": null,
+      "postprandial_seated_discomfort_documented": null,
+      "rest_symptom_evidence_text": "No rest episode documented."
+    }
+  ],
+  "diagnostic_tests": [
+    {
+      "test_type": "resting_ecg",
+      "study_date": null,
+      "ordered_date": null,
+      "report_availability": "explicitly_missing",
+      "final_report": null,
+      "clinician_interpretation": null,
+      "reference_description": "No current resting ECG report is available.",
+      "measurements_text": null,
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": null,
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "documented_finding_terms": [],
+      "reference_finding_terms": [],
+      "report_present_in_packet": false,
+      "measurements_present_in_packet": false,
+      "clinician_interpretation_present_in_packet": false,
+      "ordered_documented": null,
+      "study_relationship": null
+    },
+    {
+      "test_type": "exercise_ecg",
+      "study_date": "2026-02-20",
+      "ordered_date": null,
+      "report_availability": "reference_only",
+      "final_report": null,
+      "clinician_interpretation": null,
+      "reference_description": "Outside exercise ECG referenced as equivocal; full report, measurements and final clinician interpretation absent.",
+      "measurements_text": null,
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": null,
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "documented_finding_terms": [],
+      "reference_finding_terms": [
+        "equivocal"
+      ],
+      "report_present_in_packet": false,
+      "measurements_present_in_packet": false,
+      "clinician_interpretation_present_in_packet": false,
+      "ordered_documented": null,
+      "study_relationship": "supporting_study"
+    }
+  ],
+  "prior_test_history": [
+    {
+      "test_type": "stress_echocardiogram",
+      "history_date": "2026-10-01",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "period_start": "2026-04-04",
+      "period_end": "2026-10-01",
+      "test_performed_in_stated_period": false,
+      "prior_test_date": null,
+      "material_symptom_change_since_test": null,
+      "source_pages": [
+        6
+      ],
+      "text": "I am supplying the prior-test history requested for this referral. No stress echocardiogram was performed from 2026-04-04 through 2026-10-01. This October 1 history entry does not change the September 28 symptom assessment or expedited review request. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01."
+    }
+  ],
+  "clinical_context": {
+    "history_text": "Type 2 diabetes and treated hypertension; no reported syncope. Type 2 diabetes and treated hypertension are followed in primary care. Beren brings a written medication list for the referral visit. He asks that the office send the updated symptom history rather than only the earlier outside-test reference.",
+    "history_source_pages": [
+      4
+    ],
+    "medications_text": "Metformin 500 mg twice daily; lisinopril 10 mg daily.",
+    "medications_source_pages": [
+      4
+    ],
+    "vitals_text": "Blood pressure 140/82 mmHg; pulse 80 beats/min; resting oxygen saturation 97%.",
+    "vitals_source_pages": [
+      4
+    ],
+    "other_results": [
+      {
+        "source_pages": [
+          6
+        ],
+        "text": "Creatinine 0.91 mg/dL (reference 0.60-1.30), 2026-09-27."
+      }
+    ]
+  },
+  "documented_authorization_events": [],
+  "documented_specialty_review_events": [],
+  "documented_appointment_events": [],
+  "source_transfer_log": [],
+  "source_pages": [
+    {
+      "page_number": 1,
+      "document_type": "referral_transmission",
+      "raw_text": "PRIMARY CARE REFERRAL\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nReferral Transmission Record\nTransmission details\nTo\nNorthpoint Regional Health - Cardiology Intake\nFrom\nPrimary care referral source (synthetic)\nOriginal referral received\n2026-09-29\nSubject\nCardiology consult referral and stress echocardiogram order\nPacket ID\nNRH-SYN-7203\nPatient\nBeren Solas\nTransmission note\nAttached are a signed cardiology consult referral and a separate stress echocardiogram\norder for intake review.\nThis is a synthetic example. It is not valid for clinical care, insurance transactions, or patient\ncontact.\nPacket compilation\nCompiled 2026-10-01. Includes documents and addenda received after the original referral.\nThe receipt date identifies the original referral. Dates on the enclosed clinical records\nidentify their own assessments, results and supplemental entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 1 of 7"
+    },
+    {
+      "page_number": 2,
+      "document_type": "order_form",
+      "raw_text": "SIGNED ORDER FORM\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nCardiology Referral and Stress Echo Order\nPatient and referring clinician\nPatient\nBeren Solas\nDate of birth\n11/03/1964\nReferring clinician\nRowan S. Mercer, MD (synthetic)\nPacket ID\nNRH-SYN-7203\nConsult referral\nNew-patient cardiology consultation. Clinical reason: Exertional chest pressure became more\nfrequent on 2026-09-23 and now occurs during shorter walks; no rest episode documented.\nSeparate diagnostic order\nOutpatient stress echocardiogram. Indication: Exertional chest pressure became more\nfrequent on 2026-09-23 and now occurs during shorter walks; no rest episode documented.\nRequested timing: Expedited review requested.\nAuthentication\nOrder status\nSigned synthetic order\nDate signed\n2026-09-28\nSignature\nElectronically signed by Rowan S. Mercer, MD (synthetic)\nThe consult and imaging order are separate requests. No payer decision is recorded in this\norder.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 2 of 7"
+    },
+    {
+      "page_number": 3,
+      "document_type": "registration",
+      "raw_text": "NORTHPOINT REGIONAL HEALTH\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nPatient Registration\nRegistration\nPatient\nBeren Solas\nDate of birth\n11/03/1964\nMedical record number\nNRH-SYN-7203\nReferral link\npacket NRH-SYN-7203; original referral received 2026-09-29.\nIntake destination\nNorthpoint Cardiology Intake\nCoverage listed at registration\nPrimary product\nSummit Crest Medicare Advantage\nMember ID\nSCMA-SYN-8203\nSubscriber / coverage\norder\nSelf / primary plan\nRegistration status\nPending document and benefits review\nIntake notes\nLocation preference: main outpatient clinic. Record for a future appointment discussion; no\nappointment reserved.\nPreferred communication channel and live contact details are omitted from this synthetic\nexercise.\nRegistration is an intake record; coverage verification is shown in the separate dated\nbenefits response on combined packet page 7. The listed product and member ID are\nregistration entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 3 of 7"
+    },
+    {
+      "page_number": 4,
+      "document_type": "clinical_note",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nPrimary Care Progress Note\n2026-09-28; Rowan S. Mercer, MD; final signed note.\nHistory of present illness\nBeren presents to review a change in exertional chest pressure. On September 23, the\npressure became more frequent and began occurring during shorter walks. He uses the walk\nfrom his home toward the neighborhood shops to explain the difference: he now notices the\nsymptom earlier along the route than he did before the change.\nThe change in walking tolerance is the reason for today's referral assessment. He is paying\ncloser attention to how far he has walked when the pressure begins and wants the\ncardiology office to understand that the prior activity pattern has changed. No episode at\nrest is documented in the current history.\nAn outside exercise ECG dated February 20 is referenced in the office record as 'equivocal.'\nThe complete report was not sent with that record. The available reference does not include\nmeasurements or the final clinician interpretation. No current resting ECG report is available\nfor this referral.\nRelevant history\nType 2 diabetes and treated hypertension; no reported syncope.\nType 2 diabetes and treated hypertension are followed in primary care. Beren brings a\nwritten medication list for the referral visit. He asks that the office send the updated\nsymptom history rather than only the earlier outside-test reference.\nMedication reconciliation\nThe medication entries reviewed with the history are metformin and lisinopril. Their doses\nand frequency are reproduced below. Beren keeps the list with his appointment papers so\nthe specialty office can review the same primary care entries.\nChart medication list\nMetformin 500 mg twice daily; lisinopril 10 mg daily.\nOffice observations\nBlood pressure 140/82 mmHg; pulse 80 beats/min; resting oxygen\nsaturation 97%.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 4 of 7"
+    },
+    {
+      "page_number": 5,
+      "document_type": "clinical_note_assessment",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nPrimary Care Progress Note - Assessment\nContinuation of 2026-09-28 progress note.\nFocused symptom review\nCardiovascular: chest pressure with walking, more frequent since September 23 and\noccurring during shorter walks. No rest episode is documented. Syncope has not been\nreported. Today's discussion concentrates on the interval change and its date.\nFocused examination\nAlert and participates in the interval history. The office blood pressure, pulse and resting\noxygen saturation are recorded on the preceding page. Further examination findings are not\nrecorded in this referral entry.\nAssessment and plan\nExertional chest pressure with a material symptom increase beginning 2026-09-23. I request\nexpedited cardiology review. Outpatient stress echocardiogram ordered for the exertional\nsymptoms, with a separate new-patient cardiology consultation.\nPlease review the change described during shorter walks. The February 20 outside exercise\nECG is referenced as 'equivocal,' but its full report, measurements and final interpretation\nare absent from this transfer. We do not have a current resting ECG report to send. The\noutside-test reference and the current symptom assessment are different records.\nReferral communication\nSend the signed consult referral and separate stress echocardiogram order with this\nSeptember 28 assessment. Beren prefers the main outpatient clinic if an appointment is\nlater offered. The document request to the referring office should identify the report needed;\nno appointment or completed specialty review is recorded here.\nAuthentication\nNote status: final. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-09-28.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 5 of 7"
+    },
+    {
+      "page_number": 6,
+      "document_type": "reports_and_supplements",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nReports and Referral Supplements\nReferral records correspondence\nTransfer compilation: 2026-10-01. From the referring office to Northpoint Cardiology Intake.\nThe office record references an outside exercise ECG dated 2026-02-20 as 'equivocal.' Only\nthat reference in the signed clinical note is being transferred. The full report, measurements\nand clinician interpretation are absent. No current resting ECG report is available with the\nreferral. The dated laboratory result below is included separately.\nOther dated result\nCreatinine 0.91 mg/dL (reference 0.60-1.30), 2026-09-27.\nSupplemental prior-test history - 2026-10-01\nI am supplying the prior-test history requested for this referral. No stress echocardiogram\nwas performed from 2026-04-04 through 2026-10-01. This October 1 history entry does not\nchange the September 28 symptom assessment or expedited review request.\nElectronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01.\nUse supplied clinician-written interpretations as written. Candidates are not asked to\ninterpret a tracing or make a treatment decision.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 6 of 7"
+    },
+    {
+      "page_number": 7,
+      "document_type": "insurance_card_and_benefits",
+      "raw_text": "INBOUND DOCUMENT IMAGING\nBeren Solas | DOB 11/03/1964 | NRH-SYN-7203\nInsurance Card and Benefits Response\nInsurance card - front\nPlan\nSummit Crest Medicare Advantage\nMember\nBeren Solas\nDate of birth\n11/03/1964\nMember ID\nSCMA-SYN-8203\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING\nThis card identifies the listed product and member; it is a separate artifact from the dated\nbenefits response below.\nDated electronic benefits response\nResponse date\n2026-09-30\nMember / exact product\nSCMA-SYN-8203 / Summit Crest Medicare Advantage\nQuery service / facility\nOutpatient stress echocardiogram at Northpoint Regional Health\nCoverage period\n2026-01-01 through 2026-12-31.\nStatus at evaluation\nActive on 2026-10-01; exact product and member matched.\nThe benefits response identifies the plan product for the supplied exercise rules. It does not\nstate that prior authorization was approved or that scheduling may proceed.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 03 | Page 7 of 7"
+    }
+  ],
+  "source_inventory": {
+    "referral_transmission_present": true,
+    "order_form_present": true,
+    "registration_present": true,
+    "clinical_note_present": true,
+    "insurance_card_present": true,
+    "dated_benefits_response_present": true,
+    "signed_prior_test_history_present": true,
+    "authorization_decision_present": false,
+    "receiving_clinic_review_record_present": false,
+    "appointment_record_present": false
+  }
+}

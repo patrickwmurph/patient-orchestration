@@ -1,0 +1,36 @@
+{
+  "_purpose": "TEST-ONLY. Decisive phrases the expected outcomes rely on, asserted directly against the original PDF text layer (not the JSON). Page = 1-based combined PDF page.",
+  "Patient_01_Tessa_Lornwell.pdf": [
+    [1, "DOB: 06/12/1958"], [2, "06/12/1958"], [3, "06/21/1958"], [9, "06/21/1958"],
+    [3, "Pending current E&B check"], [3, "NRH-SYN-7005"], [9, "SCMA-SYN-71043"], [3, "SCMA-SYN-71043"],
+    [2, "Next available after intake review"], [2, "Date signed"], [2, "09/20/2026"],
+    [4, "nonspecific ST-T changes"], [8, "Stress echo order signed"]
+  ],
+  "Patient_02_Ada_Merrin.pdf": [
+    [7, "Active on 2026-10-01"], [5, "Routine cardiology review is requested"], [6, "no stress echocardiogram was performed from 2026-04-04 through 2026-10-01"], [6, "nonspecific ST-T changes"]
+  ],
+  "Patient_03_Beren_Solas.pdf": [
+    [5, "I request expedited cardiology review"], [4, "September 23"], [5, "We do not have a current resting ECG report to send"], [5, "equivocal"]
+  ],
+  "Patient_04_Cora_Venn.pdf": [
+    [5, "I have no concern for possible coronary ischemia"], [5, "denies exertional chest discomfort and exertional dyspnea"], [6, "normal sinus rhythm"]
+  ],
+  "Patient_05_Dalia_Kest.pdf": [
+    [7, "Harborstone Health Commercial PPO"], [5, "I request expedited cardiology review"], [6, "equivocal"]
+  ],
+  "Patient_06_Elias_Brinn.pdf": [
+    [7, "Harborstone Health Commercial HMO"], [5, "A resting ECG was requested, but its report is not in the documents being sent"], [6, "equivocal"]
+  ],
+  "Patient_07_Farah_Quill.pdf": [
+    [5, "I explicitly request urgent cardiology clinical review"], [6, "horizontal ST depression"], [7, "Lakeshore Community Health Managed Medicaid"]
+  ],
+  "Patient_08_Gideon_Hale.pdf": [
+    [5, "I request urgent cardiology clinical review because of this new rest episode"], [5, "supersedes the routine timing"], [5, "The report is not attached to this transfer"]
+  ],
+  "Patient_09_Hana_Orrel.pdf": [
+    [5, "Symptoms have not changed since the equivalent stress echocardiogram performed on 2026-08-15"], [7, "No inducible ischemia"], [6, "nonspecific ST-T changes"], [8, "Harborstone Health Commercial HMO"]
+  ],
+  "Patient_10_Imani_Voss.pdf": [
+    [7, "2026-09-15"], [7, "inactive"], [5, "I request expedited cardiology review"], [6, "nonspecific ST-T changes"]
+  ]
+}

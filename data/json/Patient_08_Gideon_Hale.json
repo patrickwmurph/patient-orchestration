@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_record_key": "packet-08",
+  "synthetic": true,
+  "source_pdf": {
+    "filename": "Patient_08_Gideon_Hale.pdf",
+    "page_count": 7,
+    "sha256": "e1055a0392d9877dac49fe23d7f22bfd449ffc5111178290d2aeed7b5755c846"
+  },
+  "referral": {
+    "packet_id": "NRH-SYN-7208",
+    "received_date": "2026-09-20",
+    "received_time_local": null,
+    "transmission_sent_local": null,
+    "transmission_timezone_label": null,
+    "compilation_date": "2026-10-01",
+    "referring_organization": "Primary care referral source (synthetic)",
+    "receiving_organization": "Northpoint Regional Health - Cardiology Intake",
+    "source_pages": [
+      1,
+      3
+    ],
+    "subject": "Cardiology consult referral and stress echocardiogram order"
+  },
+  "identity_observations": [
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 4,
+      "source_section": "clinical_addendum",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 4,
+      "source_section": "clinical_addendum",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 4,
+      "source_section": "clinical_addendum",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 5,
+      "source_section": "clinical_addendum_assessment",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 5,
+      "source_section": "clinical_addendum_assessment",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 5,
+      "source_section": "clinical_addendum_assessment",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7208",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1962-03-18",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Gideon Hale",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7208",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7208",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7208",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Referral link"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7208",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Medical record number"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8208",
+      "source_page": 7,
+      "source_section": "benefits_response",
+      "source_label": "Member / exact product"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8208",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Member ID"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "SCMA-SYN-8208",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member ID"
+    }
+  ],
+  "registration": {
+    "source_page": 3,
+    "patient_name": "Gideon Hale",
+    "date_of_birth": "1962-03-18",
+    "mrn": "NRH-SYN-7208",
+    "packet_id": "NRH-SYN-7208",
+    "product": "Summit Crest Medicare Advantage",
+    "member_id": "SCMA-SYN-8208",
+    "subscriber": "Self",
+    "coverage_order": "Primary",
+    "coverage_verification_text": null,
+    "registration_status_text": "Pending document and benefits review",
+    "location_preference": "Main outpatient clinic",
+    "location_source_pages": [
+      3
+    ],
+    "address": null,
+    "phone": null,
+    "preferred_language": null,
+    "referring_office_fax": null,
+    "source_assigned_team_text": null
+  },
+  "insurance_cards": [
+    {
+      "source_page": 7,
+      "patient_name": "Gideon Hale",
+      "date_of_birth": "1962-03-18",
+      "product": "Summit Crest Medicare Advantage",
+      "member_id": "SCMA-SYN-8208",
+      "group": null
+    }
+  ],
+  "benefits_responses": [
+    {
+      "source_page": 7,
+      "response_date": "2026-09-30",
+      "member_id": "SCMA-SYN-8208",
+      "product": "Summit Crest Medicare Advantage",
+      "query_service": "Outpatient stress echocardiogram",
+      "query_facility": "Northpoint Regional Health",
+      "coverage_start": "2026-01-01",
+      "coverage_end": "2026-12-31",
+      "evaluation_date": "2026-10-01",
+      "payer_reported_coverage_status": "active",
+      "status_text": "Active on 2026-10-01; exact product and member matched.",
+      "termination_date": null,
+      "authorization_decision_text": null
+    }
+  ],
+  "orders": [
+    {
+      "local_order_key": "packet-08-consult",
+      "service_type": "consult",
+      "service_name": "New-patient cardiology consultation",
+      "indication_text": "Stable exertional chest pressure, without a reported rest episode as of 2026-09-20.",
+      "requested_timing_text": "Next available after intake review on original referral.",
+      "signed": true,
+      "signed_date": "2026-09-20",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    },
+    {
+      "local_order_key": "packet-08-diagnostic",
+      "service_type": "diagnostic",
+      "service_name": "Outpatient stress echocardiogram",
+      "indication_text": "Stable exertional chest pressure, without a reported rest episode as of 2026-09-20.",
+      "requested_timing_text": "Next available after intake review on original referral.",
+      "signed": true,
+      "signed_date": "2026-09-20",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    }
+  ],
+  "clinical_assessments": [
+    {
+      "assessment_date": "2026-09-20",
+      "document_type": "original_order_history",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "final": null,
+      "symptom": "chest pressure",
+      "trigger": "exertion",
+      "duration_text": null,
+      "course_text": "stable exertional chest pressure",
+      "symptom_change_date": null,
+      "exertional_worsening_documented": false,
+      "rest_symptom_evidence": "not_reported",
+      "new_rest_episode_documented": null,
+      "rest_episode_date": null,
+      "clinician_requested_review": null,
+      "clinician_concern_for_possible_coronary_ischemia": null,
+      "syncope_evidence": null,
+      "exertional_chest_discomfort": true,
+      "exertional_dyspnea": null,
+      "relieved_by_rest": null,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": null,
+      "prior_assessment_date": null,
+      "history_text": "Stable exertional chest pressure, without a reported rest episode as of 2026-09-20.",
+      "assessment_text": null,
+      "source_pages": [
+        2
+      ],
+      "symptom_type": "chest_pressure",
+      "symptom_improves_with_rest": null,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "unchanged",
+      "material_symptom_increase_documented": null,
+      "change_frequency_increased": null,
+      "lower_exertional_threshold_documented": null,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": null,
+      "symptom_duration_weeks": null,
+      "worsening_duration_days": null,
+      "postprandial_seated_discomfort_documented": null,
+      "rest_symptom_evidence_text": "Without a reported rest episode as of 2026-09-20."
+    },
+    {
+      "assessment_date": "2026-09-30",
+      "document_type": "clinical_addendum",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "final": true,
+      "symptom": "chest pressure",
+      "trigger": "walking in earlier history",
+      "duration_text": null,
+      "course_text": "new rest episode compared with earlier stable exertional pattern",
+      "symptom_change_date": "2026-09-30",
+      "exertional_worsening_documented": null,
+      "rest_symptom_evidence": "present",
+      "new_rest_episode_documented": true,
+      "rest_episode_date": "2026-09-30",
+      "clinician_requested_review": "urgent",
+      "clinician_concern_for_possible_coronary_ischemia": null,
+      "syncope_evidence": null,
+      "exertional_chest_discomfort": true,
+      "exertional_dyspnea": null,
+      "relieved_by_rest": null,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": true,
+      "prior_assessment_date": "2026-09-20",
+      "history_text": "Gideon is seen for an update to the cardiology referral sent on September 20. At the time of that referral, his chest pressure was exertional and stable, without a reported rest episode. The original consult referral and stress echocardiogram order requested the next available appointment after intake review. Today, September 30, he reports a new episode of chest pressure at rest. He distinguishes this episode from the pressure described during walks at the earlier visit. The rest episode occurred today. He is concerned about the change and asks that the cardiology office receive this update. His usual example of exertion is walking along his neighborhood route. He had used that walk to describe the earlier stable symptom pattern. When discussing the current episode, he emphasizes that he was resting rather than walking. The new setting is the important change in his account.",
+      "assessment_text": "New chest-pressure episode at rest on 2026-09-30. I request urgent cardiology clinical review because of this new rest episode. This request supersedes the routine timing on the September 20 referral. The outpatient stress echocardiogram order remains part of the original referral, but the present request is for clinical review of the changed history. A current resting ECG was ordered by our office on September 30. The report is not attached to this transfer. Please review the changed symptom history urgently; the ECG report is still outstanding from the documents being sent.",
+      "source_pages": [
+        4,
+        5
+      ],
+      "symptom_type": "chest_pressure",
+      "symptom_improves_with_rest": null,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "changed",
+      "material_symptom_increase_documented": null,
+      "change_frequency_increased": null,
+      "lower_exertional_threshold_documented": null,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": null,
+      "symptom_duration_weeks": null,
+      "worsening_duration_days": null,
+      "postprandial_seated_discomfort_documented": null,
+      "rest_symptom_evidence_text": "New episode at rest on September 30."
+    }
+  ],
+  "diagnostic_tests": [
+    {
+      "test_type": "resting_ecg",
+      "study_date": null,
+      "ordered_date": "2026-09-30",
+      "report_availability": "explicitly_missing",
+      "final_report": null,
+      "clinician_interpretation": null,
+      "reference_description": "Current resting ECG requested 2026-09-30; report, measurements and clinician interpretation absent.",
+      "measurements_text": null,
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": null,
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "documented_finding_terms": [],
+      "reference_finding_terms": [],
+      "report_present_in_packet": false,
+      "measurements_present_in_packet": false,
+      "clinician_interpretation_present_in_packet": false,
+      "ordered_documented": true,
+      "study_relationship": null
+    }
+  ],
+  "prior_test_history": [
+    {
+      "test_type": "stress_echocardiogram",
+      "history_date": "2026-10-01",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "period_start": "2026-04-04",
+      "period_end": "2026-10-01",
+      "test_performed_in_stated_period": false,
+      "prior_test_date": null,
+      "material_symptom_change_since_test": null,
+      "source_pages": [
+        6
+      ],
+      "text": "Supplemental test history for the existing referral: no stress echocardiogram was performed from 2026-04-04 through 2026-10-01. This October 1 confirmation concerns prior-test history only. The September 30 symptom update and urgent clinical review request remain unchanged. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01."
+    }
+  ],
+  "clinical_context": {
+    "history_text": "Treated hypertension and former tobacco use. Treated hypertension and former tobacco use are recorded in his primary care history. He brings his medication list with him. His immediate concern today is the difference between the new rest episode and the exertional symptoms described with the original referral.",
+    "history_source_pages": [
+      4
+    ],
+    "medications_text": "Losartan 25 mg daily; rosuvastatin 10 mg daily.",
+    "medications_source_pages": [
+      4
+    ],
+    "vitals_text": "Blood pressure 146/84 mmHg; pulse 88 beats/min; resting oxygen saturation 97%.",
+    "vitals_source_pages": [
+      4
+    ],
+    "other_results": [
+      {
+        "source_pages": [
+          6
+        ],
+        "text": "Creatinine 0.95 mg/dL (reference 0.60-1.30), 2026-09-30."
+      }
+    ]
+  },
+  "documented_authorization_events": [],
+  "documented_specialty_review_events": [],
+  "documented_appointment_events": [],
+  "source_transfer_log": [],
+  "source_pages": [
+    {
+      "page_number": 1,
+      "document_type": "referral_transmission",
+      "raw_text": "PRIMARY CARE REFERRAL\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nReferral Transmission Record\nTransmission details\nTo\nNorthpoint Regional Health - Cardiology Intake\nFrom\nPrimary care referral source (synthetic)\nOriginal referral received\n2026-09-20\nSubject\nCardiology consult referral and stress echocardiogram order\nPacket ID\nNRH-SYN-7208\nPatient\nGideon Hale\nTransmission note\nAttached are a signed cardiology consult referral and a separate stress echocardiogram\norder for intake review.\nThis is a synthetic example. It is not valid for clinical care, insurance transactions, or patient\ncontact.\nPacket compilation\nCompiled 2026-10-01. Includes the 2026-09-20 order, the 2026-09-30 signed clinical\naddendum, and the 2026-10-01 signed prior-test-history addendum.\nThe receipt date identifies the original referral. Dates on the enclosed clinical records\nidentify their own assessments, results and supplemental entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 1 of 7"
+    },
+    {
+      "page_number": 2,
+      "document_type": "order_form",
+      "raw_text": "SIGNED ORDER FORM\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nCardiology Referral and Stress Echo Order\nPatient and referring clinician\nPatient\nGideon Hale\nDate of birth\n03/18/1962\nReferring clinician\nRowan S. Mercer, MD (synthetic)\nPacket ID\nNRH-SYN-7208\nConsult referral\nNew-patient cardiology consultation. Clinical reason: Stable exertional chest pressure,\nwithout a reported rest episode as of 2026-09-20.\nSeparate diagnostic order\nOutpatient stress echocardiogram. Indication: Stable exertional chest pressure, without a\nreported rest episode as of 2026-09-20.\nRequested timing: Next available after intake review on original referral.\nAuthentication\nOrder status\nSigned synthetic order\nDate signed\n2026-09-20\nSignature\nElectronically signed by Rowan S. Mercer, MD (synthetic)\nThe consult and imaging order are separate requests. No payer decision is recorded in this\norder.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 2 of 7"
+    },
+    {
+      "page_number": 3,
+      "document_type": "registration",
+      "raw_text": "NORTHPOINT REGIONAL HEALTH\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nPatient Registration\nRegistration\nPatient\nGideon Hale\nDate of birth\n03/18/1962\nMedical record number\nNRH-SYN-7208\nReferral link\npacket NRH-SYN-7208; original referral received 2026-09-20.\nIntake destination\nNorthpoint Cardiology Intake\nCoverage listed at registration\nPrimary product\nSummit Crest Medicare Advantage\nMember ID\nSCMA-SYN-8208\nSubscriber / coverage\norder\nSelf / primary plan\nRegistration status\nPending document and benefits review\nIntake notes\nLocation preference: main outpatient clinic, if available. This preference was recorded for an\neventual appointment discussion and does not record clinical review or scheduling.\nPreferred communication channel and live contact details are omitted from this synthetic\nexercise.\nRegistration is an intake record; coverage verification is shown in the separate dated\nbenefits response on combined packet page 7. The listed product and member ID are\nregistration entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 3 of 7"
+    },
+    {
+      "page_number": 4,
+      "document_type": "clinical_addendum",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nPrimary Care Clinical Update\n2026-09-30; Rowan S. Mercer, MD; final signed note.\nHistory of present illness\nGideon is seen for an update to the cardiology referral sent on September 20. At the time of\nthat referral, his chest pressure was exertional and stable, without a reported rest episode.\nThe original consult referral and stress echocardiogram order requested the next available\nappointment after intake review.\nToday, September 30, he reports a new episode of chest pressure at rest. He distinguishes\nthis episode from the pressure described during walks at the earlier visit. The rest episode\noccurred today. He is concerned about the change and asks that the cardiology office\nreceive this update.\nHis usual example of exertion is walking along his neighborhood route. He had used that\nwalk to describe the earlier stable symptom pattern. When discussing the current episode,\nhe emphasizes that he was resting rather than walking. The new setting is the important\nchange in his account.\nRelevant history\nTreated hypertension and former tobacco use.\nTreated hypertension and former tobacco use are recorded in his primary care history. He\nbrings his medication list with him. His immediate concern today is the difference between\nthe new rest episode and the exertional symptoms described with the original referral.\nMedication reconciliation\nThe current chart entries are losartan and rosuvastatin, with doses reproduced below.\nGideon keeps the medication list with his appointment papers. The same list will accompany\nthe referral update so it is available for the cardiology consultation.\nChart medication list\nLosartan 25 mg daily; rosuvastatin 10 mg daily.\nOffice observations\nBlood pressure 146/84 mmHg; pulse 88 beats/min; resting oxygen\nsaturation 97%.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 4 of 7"
+    },
+    {
+      "page_number": 5,
+      "document_type": "clinical_addendum_assessment",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nPrimary Care Clinical Update - Assessment\nContinuation of 2026-09-30 clinical addendum.\nFocused symptom review\nCardiovascular: exertional pressure described with the September 20 referral; new episode\nat rest on September 30. The discussion today focused on the change in symptom setting\nand the need to update the cardiology referral.\nFocused examination\nAlert and able to give the interval history. Blood pressure, pulse and resting oxygen\nsaturation were recorded for this update and appear on the preceding page. Further\nexamination findings are not recorded in this referral entry.\nAssessment and plan\nNew chest-pressure episode at rest on 2026-09-30. I request urgent cardiology clinical\nreview because of this new rest episode. This request supersedes the routine timing on the\nSeptember 20 referral. The outpatient stress echocardiogram order remains part of the\noriginal referral, but the present request is for clinical review of the changed history.\nA current resting ECG was ordered by our office on September 30. The report is not attached\nto this transfer. Please review the changed symptom history urgently; the ECG report is still\noutstanding from the documents being sent.\nReferral communication\nSend this dated clinical addendum with the original signed referral and imaging order to\nNorthpoint Cardiology Intake. The September 20 documents describe the earlier history; this\nSeptember 30 update conveys the new rest episode and urgent review request. The record\ncontains no completed cardiology triage or clinical clearance.\nAuthentication\nNote status: final. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-09-30.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 5 of 7"
+    },
+    {
+      "page_number": 6,
+      "document_type": "reports_and_supplements",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nReports and Referral Supplements\nReferral records correspondence\nTransfer compilation: 2026-10-01. From the referring office to Northpoint Cardiology Intake.\nThe current resting ECG was requested on 2026-09-30. We are sending the dated clinical\nupdate and the laboratory result below. The ECG report, measurements and clinician\ninterpretation are not included with this transfer. This correspondence does not provide an\nECG result.\nOther dated result\nCreatinine 0.95 mg/dL (reference 0.60-1.30), 2026-09-30.\nSupplemental prior-test history - 2026-10-01\nSupplemental test history for the existing referral: no stress echocardiogram was performed\nfrom 2026-04-04 through 2026-10-01. This October 1 confirmation concerns prior-test\nhistory only. The September 30 symptom update and urgent clinical review request remain\nunchanged.\nElectronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01.\nUse supplied clinician-written interpretations as written. Candidates are not asked to\ninterpret a tracing or make a treatment decision.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 6 of 7"
+    },
+    {
+      "page_number": 7,
+      "document_type": "insurance_card_and_benefits",
+      "raw_text": "INBOUND DOCUMENT IMAGING\nGideon Hale | DOB 03/18/1962 | NRH-SYN-7208\nInsurance Card and Benefits Response\nInsurance card - front\nPlan\nSummit Crest Medicare Advantage\nMember\nGideon Hale\nDate of birth\n03/18/1962\nMember ID\nSCMA-SYN-8208\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING\nThis card identifies the listed product and member; it is a separate artifact from the dated\nbenefits response below.\nDated electronic benefits response\nResponse date\n2026-09-30\nMember / exact product\nSCMA-SYN-8208 / Summit Crest Medicare Advantage\nQuery service / facility\nOutpatient stress echocardiogram at Northpoint Regional Health\nCoverage period\n2026-01-01 through 2026-12-31.\nStatus at evaluation\nActive on 2026-10-01; exact product and member matched.\nThe benefits response identifies the plan product for the supplied exercise rules. It does not\nstate that prior authorization was approved or that scheduling may proceed.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 08 | Page 7 of 7"
+    }
+  ],
+  "source_inventory": {
+    "referral_transmission_present": true,
+    "order_form_present": true,
+    "registration_present": true,
+    "clinical_note_present": true,
+    "insurance_card_present": true,
+    "dated_benefits_response_present": true,
+    "signed_prior_test_history_present": true,
+    "authorization_decision_present": false,
+    "receiving_clinic_review_record_present": false,
+    "appointment_record_present": false
+  }
+}

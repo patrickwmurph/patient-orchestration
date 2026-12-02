@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_record_key": "packet-07",
+  "synthetic": true,
+  "source_pdf": {
+    "filename": "Patient_07_Farah_Quill.pdf",
+    "page_count": 7,
+    "sha256": "2b3c02bf48a533ebb8b06108b3d4a9021717b680d79726044ffa07f8b773967d"
+  },
+  "referral": {
+    "packet_id": "NRH-SYN-7207",
+    "received_date": "2026-09-30",
+    "received_time_local": null,
+    "transmission_sent_local": null,
+    "transmission_timezone_label": null,
+    "compilation_date": "2026-10-01",
+    "referring_organization": "Primary care referral source (synthetic)",
+    "receiving_organization": "Northpoint Regional Health - Cardiology Intake",
+    "source_pages": [
+      1,
+      3
+    ],
+    "subject": "Cardiology consult referral and stress echocardiogram order"
+  },
+  "identity_observations": [
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 4,
+      "source_section": "clinical_note",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 5,
+      "source_section": "clinical_note_assessment",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "page header"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "DOB header"
+    },
+    {
+      "identifier_type": "untyped_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 7,
+      "source_section": "insurance_card_and_benefits",
+      "source_label": "unlabeled header identifier"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member"
+    },
+    {
+      "identifier_type": "date_of_birth",
+      "value": "1967-12-05",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Date of birth"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Patient"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7207",
+      "source_page": 1,
+      "source_section": "referral_transmission",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7207",
+      "source_page": 2,
+      "source_section": "order_form",
+      "source_label": "Packet ID"
+    },
+    {
+      "identifier_type": "packet_id",
+      "value": "NRH-SYN-7207",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Referral link"
+    },
+    {
+      "identifier_type": "mrn",
+      "value": "NRH-SYN-7207",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Medical record number"
+    },
+    {
+      "identifier_type": "patient_name",
+      "value": "Farah Quill",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "Patient / record"
+    },
+    {
+      "identifier_type": "clinical_record_identifier",
+      "value": "NRH-SYN-7207",
+      "source_page": 6,
+      "source_section": "reports_and_supplements",
+      "source_label": "Patient / record"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "LCH-SYN-8207",
+      "source_page": 7,
+      "source_section": "benefits_response",
+      "source_label": "Member / exact product"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "LCH-SYN-8207",
+      "source_page": 3,
+      "source_section": "registration",
+      "source_label": "Member ID"
+    },
+    {
+      "identifier_type": "member_id",
+      "value": "LCH-SYN-8207",
+      "source_page": 7,
+      "source_section": "insurance_card",
+      "source_label": "Member ID"
+    }
+  ],
+  "registration": {
+    "source_page": 3,
+    "patient_name": "Farah Quill",
+    "date_of_birth": "1967-12-05",
+    "mrn": "NRH-SYN-7207",
+    "packet_id": "NRH-SYN-7207",
+    "product": "Lakeshore Community Health Managed Medicaid",
+    "member_id": "LCH-SYN-8207",
+    "subscriber": "Self",
+    "coverage_order": "Primary",
+    "coverage_verification_text": null,
+    "registration_status_text": "Pending document and benefits review",
+    "location_preference": "Main outpatient clinic",
+    "location_source_pages": [
+      3
+    ],
+    "address": null,
+    "phone": null,
+    "preferred_language": null,
+    "referring_office_fax": null,
+    "source_assigned_team_text": null
+  },
+  "insurance_cards": [
+    {
+      "source_page": 7,
+      "patient_name": "Farah Quill",
+      "date_of_birth": "1967-12-05",
+      "product": "Lakeshore Community Health Managed Medicaid",
+      "member_id": "LCH-SYN-8207",
+      "group": null
+    }
+  ],
+  "benefits_responses": [
+    {
+      "source_page": 7,
+      "response_date": "2026-09-30",
+      "member_id": "LCH-SYN-8207",
+      "product": "Lakeshore Community Health Managed Medicaid",
+      "query_service": "Outpatient stress echocardiogram",
+      "query_facility": "Northpoint Regional Health",
+      "coverage_start": "2026-01-01",
+      "coverage_end": "2026-12-31",
+      "evaluation_date": "2026-10-01",
+      "payer_reported_coverage_status": "active",
+      "status_text": "Active on 2026-10-01; exact product and member matched.",
+      "termination_date": null,
+      "authorization_decision_text": null
+    }
+  ],
+  "orders": [
+    {
+      "local_order_key": "packet-07-consult",
+      "service_type": "consult",
+      "service_name": "New-patient cardiology consultation",
+      "indication_text": "Exertional chest discomfort has worsened over ten days; a new episode at rest occurred on 2026-09-30, documented by the clinician.",
+      "requested_timing_text": "Urgent clinical review requested.",
+      "signed": true,
+      "signed_date": "2026-09-30",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    },
+    {
+      "local_order_key": "packet-07-diagnostic",
+      "service_type": "diagnostic",
+      "service_name": "Outpatient stress echocardiogram",
+      "indication_text": "Exertional chest discomfort has worsened over ten days; a new episode at rest occurred on 2026-09-30, documented by the clinician.",
+      "requested_timing_text": "Urgent clinical review requested.",
+      "signed": true,
+      "signed_date": "2026-09-30",
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "signature_text": "Electronically signed by Rowan S. Mercer, MD (synthetic)",
+      "referring_clinician_npi": null,
+      "referring_clinician_office": null,
+      "source_order_id": null,
+      "source_pages": [
+        2
+      ],
+      "other_signature_events": []
+    }
+  ],
+  "clinical_assessments": [
+    {
+      "assessment_date": "2026-09-30",
+      "document_type": "clinical_note",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "final": true,
+      "symptom": "chest discomfort",
+      "trigger": "walking",
+      "duration_text": "worsened over ten days",
+      "course_text": "worsened over ten days; new rest episode",
+      "symptom_change_date": null,
+      "exertional_worsening_documented": true,
+      "rest_symptom_evidence": "present",
+      "new_rest_episode_documented": true,
+      "rest_episode_date": "2026-09-30",
+      "clinician_requested_review": "urgent",
+      "clinician_concern_for_possible_coronary_ischemia": null,
+      "syncope_evidence": null,
+      "exertional_chest_discomfort": true,
+      "exertional_dyspnea": null,
+      "relieved_by_rest": null,
+      "material_change_since_prior_stress_echo": null,
+      "prior_stress_echo_comparison_date": null,
+      "supersedes_prior_requested_timing": null,
+      "prior_assessment_date": null,
+      "history_text": "Farah is seen for worsening chest discomfort. Over ten days, the discomfort with exertion has worsened. She uses walking along the path to her building as an example of the activity during which she has noticed the symptom. She is concerned that the pattern has changed during this period. Today, September 30, she describes a new episode at rest. This is distinct from the exertional episodes she had been describing. The rest episode occurred today and is part of the current clinical assessment, rather than an earlier event recalled from the beginning of the ten-day course. The resting ECG obtained September 30 has a final abnormal interpretation with new horizontal ST depression compared with the August 20 tracing. I consider this a high-risk finding requiring urgent clinical review. The new rest episode and the ECG finding are being sent together to the cardiology service.",
+      "assessment_text": "Worsening exertional chest discomfort, with a new rest episode on 2026-09-30. I explicitly request urgent cardiology clinical review because of the new rest episode and the high-risk ECG finding. The September 30 resting ECG is abnormal, showing new horizontal ST depression compared with the 2026-08-20 tracing. The outpatient stress echocardiogram order is present, together with the separate cardiology consultation request. Routine test scheduling is not the immediate next step. Please review the changed symptoms and final ECG interpretation urgently. No stress echocardiogram in the lookback period.",
+      "source_pages": [
+        4,
+        5
+      ],
+      "symptom_type": "chest_discomfort",
+      "symptom_improves_with_rest": null,
+      "symptom_resolves_with_rest": null,
+      "symptom_stability_documented": "worsening",
+      "material_symptom_increase_documented": null,
+      "change_frequency_increased": null,
+      "lower_exertional_threshold_documented": null,
+      "unchanged_duration_weeks": null,
+      "symptom_duration_months": null,
+      "symptom_duration_weeks": null,
+      "worsening_duration_days": 10,
+      "postprandial_seated_discomfort_documented": null,
+      "rest_symptom_evidence_text": "New episode at rest on September 30."
+    }
+  ],
+  "diagnostic_tests": [
+    {
+      "test_type": "resting_ecg",
+      "study_date": "2026-09-30",
+      "ordered_date": null,
+      "report_availability": "attached",
+      "final_report": true,
+      "clinician_interpretation": "abnormal resting ECG with new horizontal ST depression compared with the 2026-08-20 tracing, a high-risk finding requiring urgent clinical review; report final.",
+      "reference_description": null,
+      "measurements_text": "Rate 92 beats/min; PR 164 ms; QRS 98 ms.",
+      "clinician_high_risk_finding": true,
+      "comparison_study_date": "2026-08-20",
+      "clinician_abnormal_or_nondiagnostic_finding": true,
+      "source_pages": [
+        6
+      ],
+      "documented_finding_terms": [
+        "new_horizontal_st_depression",
+        "high_risk_finding"
+      ],
+      "reference_finding_terms": [],
+      "report_present_in_packet": true,
+      "measurements_present_in_packet": true,
+      "clinician_interpretation_present_in_packet": true,
+      "ordered_documented": null,
+      "study_relationship": "supporting_study"
+    },
+    {
+      "test_type": "resting_ecg",
+      "study_date": "2026-08-20",
+      "ordered_date": null,
+      "report_availability": "reference_only",
+      "final_report": null,
+      "clinician_interpretation": null,
+      "reference_description": "Earlier tracing referenced for comparison in 2026-09-30 final report.",
+      "measurements_text": null,
+      "clinician_high_risk_finding": null,
+      "comparison_study_date": null,
+      "clinician_abnormal_or_nondiagnostic_finding": null,
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "documented_finding_terms": [],
+      "reference_finding_terms": [],
+      "report_present_in_packet": false,
+      "measurements_present_in_packet": false,
+      "clinician_interpretation_present_in_packet": false,
+      "ordered_documented": null,
+      "study_relationship": "comparison_reference"
+    }
+  ],
+  "prior_test_history": [
+    {
+      "test_type": "stress_echocardiogram",
+      "history_date": "2026-10-01",
+      "signed": true,
+      "signer": "Rowan S. Mercer, MD (synthetic)",
+      "period_start": "2026-04-04",
+      "period_end": "2026-10-01",
+      "test_performed_in_stated_period": false,
+      "prior_test_date": null,
+      "material_symptom_change_since_test": null,
+      "source_pages": [
+        6
+      ],
+      "text": "I confirm for the existing cardiology referral that no stress echocardiogram was performed from 2026-04-04 through 2026-10-01. This October 1 entry supplies prior-test history only. The September 30 assessment, rest episode and urgent clinical review request are unchanged. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01."
+    }
+  ],
+  "clinical_context": {
+    "history_text": "Treated diabetes and dyslipidemia; no stress echo in the lookback period. Treated diabetes and dyslipidemia are recorded in her primary care history. Farah brings a medication list with her appointment papers. Her concern today centers on the worsening exertional discomfort and the new episode at rest.",
+    "history_source_pages": [
+      4
+    ],
+    "medications_text": "Metformin 500 mg twice daily; atorvastatin 40 mg daily.",
+    "medications_source_pages": [
+      4
+    ],
+    "vitals_text": "Blood pressure 148/86 mmHg; pulse 92 beats/min; resting oxygen saturation 96%.",
+    "vitals_source_pages": [
+      4
+    ],
+    "other_results": [
+      {
+        "source_pages": [
+          6
+        ],
+        "text": "Hemoglobin 13.1 g/dL (reference 12.0-16.0), 2026-09-30."
+      }
+    ]
+  },
+  "documented_authorization_events": [],
+  "documented_specialty_review_events": [],
+  "documented_appointment_events": [],
+  "source_transfer_log": [],
+  "source_pages": [
+    {
+      "page_number": 1,
+      "document_type": "referral_transmission",
+      "raw_text": "PRIMARY CARE REFERRAL\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nReferral Transmission Record\nTransmission details\nTo\nNorthpoint Regional Health - Cardiology Intake\nFrom\nPrimary care referral source (synthetic)\nOriginal referral received\n2026-09-30\nSubject\nCardiology consult referral and stress echocardiogram order\nPacket ID\nNRH-SYN-7207\nPatient\nFarah Quill\nTransmission note\nAttached are a signed cardiology consult referral and a separate stress echocardiogram\norder for intake review.\nThis is a synthetic example. It is not valid for clinical care, insurance transactions, or patient\ncontact.\nPacket compilation\nCompiled 2026-10-01. Includes documents and addenda received after the original referral.\nThe receipt date identifies the original referral. Dates on the enclosed clinical records\nidentify their own assessments, results and supplemental entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 1 of 7"
+    },
+    {
+      "page_number": 2,
+      "document_type": "order_form",
+      "raw_text": "SIGNED ORDER FORM\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nCardiology Referral and Stress Echo Order\nPatient and referring clinician\nPatient\nFarah Quill\nDate of birth\n12/05/1967\nReferring clinician\nRowan S. Mercer, MD (synthetic)\nPacket ID\nNRH-SYN-7207\nConsult referral\nNew-patient cardiology consultation. Clinical reason: Exertional chest discomfort has\nworsened over ten days; a new episode at rest occurred on 2026-09-30, documented by the\nclinician.\nSeparate diagnostic order\nOutpatient stress echocardiogram. Indication: Exertional chest discomfort has worsened\nover ten days; a new episode at rest occurred on 2026-09-30, documented by the clinician.\nRequested timing: Urgent clinical review requested.\nAuthentication\nOrder status\nSigned synthetic order\nDate signed\n2026-09-30\nSignature\nElectronically signed by Rowan S. Mercer, MD (synthetic)\nThe consult and imaging order are separate requests. No payer decision is recorded in this\norder.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 2 of 7"
+    },
+    {
+      "page_number": 3,
+      "document_type": "registration",
+      "raw_text": "NORTHPOINT REGIONAL HEALTH\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nPatient Registration\nRegistration\nPatient\nFarah Quill\nDate of birth\n12/05/1967\nMedical record number\nNRH-SYN-7207\nReferral link\npacket NRH-SYN-7207; original referral received 2026-09-30.\nIntake destination\nNorthpoint Cardiology Intake\nCoverage listed at registration\nPrimary product\nLakeshore Community Health Managed Medicaid\nMember ID\nLCH-SYN-8207\nSubscriber / coverage\norder\nSelf / primary plan\nRegistration status\nPending document and benefits review\nIntake notes\nLocation preference: main outpatient clinic, for eventual appointment discussion. No\nappointment or completed clinical review entered.\nPreferred communication channel and live contact details are omitted from this synthetic\nexercise.\nRegistration is an intake record; coverage verification is shown in the separate dated\nbenefits response on combined packet page 7. The listed product and member ID are\nregistration entries.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 3 of 7"
+    },
+    {
+      "page_number": 4,
+      "document_type": "clinical_note",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nPrimary Care Progress Note\n2026-09-30; Rowan S. Mercer, MD; final signed note.\nHistory of present illness\nFarah is seen for worsening chest discomfort. Over ten days, the discomfort with exertion\nhas worsened. She uses walking along the path to her building as an example of the activity\nduring which she has noticed the symptom. She is concerned that the pattern has changed\nduring this period.\nToday, September 30, she describes a new episode at rest. This is distinct from the\nexertional episodes she had been describing. The rest episode occurred today and is part of\nthe current clinical assessment, rather than an earlier event recalled from the beginning of\nthe ten-day course.\nThe resting ECG obtained September 30 has a final abnormal interpretation with new\nhorizontal ST depression compared with the August 20 tracing. I consider this a high-risk\nfinding requiring urgent clinical review. The new rest episode and the ECG finding are being\nsent together to the cardiology service.\nRelevant history\nTreated diabetes and dyslipidemia; no stress echo in the lookback period.\nTreated diabetes and dyslipidemia are recorded in her primary care history. Farah brings a\nmedication list with her appointment papers. Her concern today centers on the worsening\nexertional discomfort and the new episode at rest.\nMedication reconciliation\nMetformin and atorvastatin remain the recorded medication entries, with their doses and\nfrequency below. The chart list is included with the urgent referral communication so it is\navailable to the cardiology clinician.\nChart medication list\nMetformin 500 mg twice daily; atorvastatin 40 mg daily.\nOffice observations\nBlood pressure 148/86 mmHg; pulse 92 beats/min; resting oxygen\nsaturation 96%.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 4 of 7"
+    },
+    {
+      "page_number": 5,
+      "document_type": "clinical_note_assessment",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nPrimary Care Progress Note - Assessment\nContinuation of 2026-09-30 progress note.\nFocused symptom review\nCardiovascular: exertional chest discomfort worsening over ten days; new episode at rest on\nSeptember 30. The current discussion focuses on these changes and the resting ECG\nobtained today.\nFocused examination\nAlert and able to provide the interval history. Blood pressure, pulse and resting oxygen\nsaturation were recorded during this assessment and are reproduced on the preceding page.\nFurther examination findings are not recorded in this referral entry.\nAssessment and plan\nWorsening exertional chest discomfort, with a new rest episode on 2026-09-30. I explicitly\nrequest urgent cardiology clinical review because of the new rest episode and the high-risk\nECG finding. The September 30 resting ECG is abnormal, showing new horizontal ST\ndepression compared with the 2026-08-20 tracing.\nThe outpatient stress echocardiogram order is present, together with the separate\ncardiology consultation request. Routine test scheduling is not the immediate next step.\nPlease review the changed symptoms and final ECG interpretation urgently.\nNo stress echocardiogram in the lookback period.\nReferral communication\nSend this signed September 30 assessment and the final ECG report with the referral\ndocuments to Northpoint Cardiology Intake for the requested urgent review. Farah's\neventual location preference is the main outpatient clinic. This record does not document\nthat cardiology triage or clearance has already occurred.\nAuthentication\nNote status: final. Electronically signed by Rowan S. Mercer, MD (synthetic), 2026-09-30.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 5 of 7"
+    },
+    {
+      "page_number": 6,
+      "document_type": "reports_and_supplements",
+      "raw_text": "PRIMARY CARE CLINICAL RECORD\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nReports and Referral Supplements\nResting ECG Report\nStudy date\n2026-09-30\nPatient / record\nFarah Quill / NRH-SYN-7207\nStudy measurements\nRate 92 beats/min; PR 164 ms; QRS 98 ms.\nFinal clinician interpretation\nabnormal resting ECG with new horizontal ST depression compared with the 2026-08-20\ntracing, a high-risk finding requiring urgent clinical review; report final.\nSource: primary care clinical record. Report status and clinician interpretation are final as\nrecorded above.\nOther dated result\nHemoglobin 13.1 g/dL (reference 12.0-16.0), 2026-09-30.\nSupplemental prior-test history - 2026-10-01\nI confirm for the existing cardiology referral that no stress echocardiogram was performed\nfrom 2026-04-04 through 2026-10-01. This October 1 entry supplies prior-test history only.\nThe September 30 assessment, rest episode and urgent clinical review request are\nunchanged.\nElectronically signed by Rowan S. Mercer, MD (synthetic), 2026-10-01.\nUse supplied clinician-written interpretations as written. Candidates are not asked to\ninterpret a tracing or make a treatment decision.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 6 of 7"
+    },
+    {
+      "page_number": 7,
+      "document_type": "insurance_card_and_benefits",
+      "raw_text": "INBOUND DOCUMENT IMAGING\nFarah Quill | DOB 12/05/1967 | NRH-SYN-7207\nInsurance Card and Benefits Response\nInsurance card - front\nPlan\nLakeshore Community Health Managed Medicaid\nMember\nFarah Quill\nDate of birth\n12/05/1967\nMember ID\nLCH-SYN-8207\nSYNTHETIC CARD IMAGE - NOT VALID FOR BILLING\nThis card identifies the listed product and member; it is a separate artifact from the dated\nbenefits response below.\nDated electronic benefits response\nResponse date\n2026-09-30\nMember / exact product\nLCH-SYN-8207 / Lakeshore Community Health Managed Medicaid\nQuery service / facility\nOutpatient stress echocardiogram at Northpoint Regional Health\nCoverage period\n2026-01-01 through 2026-12-31.\nStatus at evaluation\nActive on 2026-10-01; exact product and member matched.\nThe benefits response identifies the plan product for the supplied exercise rules. It does not\nstate that prior authorization was approved or that scheduling may proceed.\nSynthetic document created for interview purposes. Not a real patient.\nNot valid for clinical care, insurance transactions, or patient contact.\nPacket 07 | Page 7 of 7"
+    }
+  ],
+  "source_inventory": {
+    "referral_transmission_present": true,
+    "order_form_present": true,
+    "registration_present": true,
+    "clinical_note_present": true,
+    "insurance_card_present": true,
+    "dated_benefits_response_present": true,
+    "signed_prior_test_history_present": true,
+    "authorization_decision_present": false,
+    "receiving_clinic_review_record_present": false,
+    "appointment_record_present": false
+  }
+}
